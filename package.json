@@ -1,0 +1,30 @@
+{
+  "name": "wu-village",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run assets:check && npm run typecheck && vite build --base=./ && npm run assets:check:dist",
+    "preview": "vite preview",
+    "build:memes": "npm run assets:check && npm run typecheck && vite build --base=./ --mode meme-preview",
+    "preview:memes": "vite preview --mode meme-preview",
+    "test": "node --test tests/unit/save.test.mjs tests/unit/rumors.test.mjs",
+    "test:browser": "node --test tests/browser/game.browser.test.mjs",
+    "test:all": "npm test && npm run test:browser",
+    "assets:catalog": "node scripts/assets/manage-assets.mjs catalog",
+    "assets:check": "node scripts/assets/manage-assets.mjs check",
+    "assets:check:dist": "node scripts/assets/manage-assets.mjs check-dist",
+    "spirits:build": "D:/Anaconda3/envs/agent/python.exe scripts/assets/build-spirit-sheets.py",
+    "rumor": "node rumor-workflow/run.mjs",
+    "rumor:serve": "node rumor-workflow/run.mjs serve"
+  },
+  "dependencies": {
+    "phaser": "4.2.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "7.2.2"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "createdAt": "2026-11-28T15:20:00.000Z",
+  "status": "requires-human-review",
+  "publishedPackages": 0,
+  "note": "两条吴家村奇闻改编候选，仅保存在待审候选区；未加入 verified 来源，未调用 approve/publish，未改动 public/rumors/latest.json。",
+  "candidates": [
+    {
+      "status": "requires-human-review",
+      "lifetimeSuggestion": "限时：本轮上线窗口至北京时间 2026-12-31；机制可常驻",
+      "review": {
+        "structure": "pending",
+        "source": "pending",
+        "content": "pending",
+        "rights": "pending",
+        "economy": "pending"
+      },
+      "source": {
+        "id": "stall-dancer-20261128",
+        "name": "摊主舞者（摆摊跳舞引流）",
+        "url": "https://hunan.voc.com.cn/news/202611/34260738.html",
+        "platform": "华声在线·湖南在线（已核验）",
+        "publisher": "华声在线 曹茜茜（通讯员 马小婷）",
+        "references": [],
+        "discoveredAt": "2026-11-28T15:05:00.000Z",
+        "verifiedAt": "2026-11-28T15:12:00.000Z",
+        "context": "华声在线2026-11-15报道，长沙月亮岛牛津街夜市两名舞蹈专业毕业生摆摊卖奶皮子冰牛奶，在摊前支架直播跳中国古典舞招徕客人，路人调侃“现在摆摊还得会跳舞？”；报道还写到社区免费提供摊位、街道协助办执照。两名摊主在报道中具名，本轮未直取配图、直播视频或肖像。",
+        "meaning": "把才艺变成摊位的招牌，用表演招徕人气；也指摆摊不只是卖货，还得有点“才艺”才容易被看见，带着年轻人慢创业的松弛感。",
+        "adaptation": "改成吴家村自家摊位前，原创村民小柳支起木架踮脚扬腕招客，乡亲打趣“摆摊还得会跳舞”。两条分支只演出跟着起舞或先摆好货再比划，不产生真实成交、报价或经济结算。限时至北京时间2026-12-31。",
+        "validUntil": "2026-12-31T16:00:00.000Z",
+        "safety": "reviewed-safe",
+        "mediaRights": "no-external-media",
+        "rightsBasis": "报道配图、直播视频、两位摊主肖像及所用音乐的权利未核明；只采用“才艺招徕客人”的通用概念，使用原创村民、道具、对白和动作，未下载、复用或改编任何媒体。"
+      },
+      "event": {
+        "id": "stall-dancer-20261128",
+        "category": "stall",
+        "trigger": "market-stroll",
+        "title": "摊前跳一段",
+        "dialogue": "小柳在自家摊前支起木架，踮脚扬腕比划起来。阿婆拎着菜篮停下：“现在摆摊，还得会跳舞？”小柳笑：“不跳怕你走过去，跳一段你就记得这摊了。”",
+        "cooldownMs": 1800000,
+        "window": {
+          "startsAt": "2026-11-28T15:12:00.000Z",
+          "endsAt": "2026-12-31T16:00:00.000Z"
+        },
+        "origin": "adapted",
+        "sourceId": "stall-dancer-20261128",
+        "choices": [
+          {
+            "id": "join-dance",
+            "label": "跟着小柳比划一段",
+            "action": "sway",
+            "outcome": "你跟着踮脚扬腕，几个赶路人也停下来看。小柳收势行礼：“跳得不咋样，可这摊热闹了。”阿婆乐得直拍手，摊前多了几张熟脸。",
+            "reward": 0
+          },
+          {
+            "id": "arrange-goods",
+            "label": "先把货摆齐再比划",
+            "action": "tap",
+            "outcome": "你先把竹篮摆齐、价牌扶正，再对小柳比个手势。阿婆点头：“货摆清爽，跳不跳都愿意来。”小柳笑着把垫步让给你。",
+            "reward": 0
+          }
+        ]
+      }
+    },
+    {
+      "status": "requires-human-review",
+      "lifetimeSuggestion": "机制可常驻，本轮上线窗口至北京时间 2027-01-05",
+      "review": {
+        "structure": "pending",
+        "source": "pending",
+        "content": "pending",
+        "rights": "pending",
+        "economy": "pending"
+      },
+      "source": {
+        "id": "premade-standard-20261128",
+        "name": "预制XX（标准化去个性）",
+        "url": "https://jyt.ah.gov.cn/content/article/40778280",
+        "platform": "安徽省教育厅·咬文嚼字专栏（已核验）",
+        "publisher": "《咬文嚼字》编辑部；安徽省教育厅转载",
+        "references": [
+          "https://tel.dapenti.com/blog/more-new-v5.asp?id=196534&name=xilei"
+        ],
+        "discoveredAt": "2026-11-28T15:05:00.000Z",
+        "verifiedAt": "2026-11-28T15:12:00.000Z",
+        "context": "安徽省教育厅2025-12-31转载《咬文嚼字》编辑部“2025年十大流行语”，其中“预制XX”释义为预先制作，因预制菜公共话题走红，引申为标准化、流程化、去个性化地打造人和事。2026年11月仍见于多地语文试卷材料与网络讨论；本轮只取通用语义，不采用围绕未成年人的争议用法。",
+        "meaning": "用“预制”比喻被标准化、批量做出来的东西，少了现做的个性和烟火气；用来调侃千篇一律、按模板出品的做法。",
+        "adaptation": "改成田埂边收货时的选择：有乡亲建议使用统一“标准菜包”提前备货，也有人坚持现收现卖。两条分支只演出端起标准包比一比或转身去现摘，不改变地块、库存、报价或经济结算。机制可常驻，窗口至2027-01-05。",
+        "validUntil": "2027-01-05T00:00:00.000Z",
+        "safety": "reviewed-safe",
+        "mediaRights": "no-external-media",
+        "rightsBasis": "转载页面、试卷与博客文字的权利未取得；只采用“标准化、去个性化”的通用语义，使用原创村民、菜包、对白和动作，未下载或改编任何媒体，也未沿用围绕未成年人的争议表述。"
+      },
+      "event": {
+        "id": "premade-standard-20261128",
+        "category": "farm",
+        "trigger": "harvest",
+        "title": "现收还是标准包",
+        "dialogue": "收完一垄，吴伯搬来一摞打包好的“标准菜包”：“分量一样，摆摊省事。”隔壁田的阿禾摇头：“菜是现长的，各垄都不一样，咋能一个样？”两人一齐看向你的菜筐。",
+        "cooldownMs": 1800000,
+        "window": {
+          "startsAt": "2026-11-28T15:12:00.000Z",
+          "endsAt": "2027-01-05T00:00:00.000Z"
+        },
+        "origin": "adapted",
+        "sourceId": "premade-standard-20261128",
+        "choices": [
+          {
+            "id": "take-standard",
+            "label": "端起标准包比一比",
+            "action": "lift",
+            "outcome": "你端起菜包掂了掂，又放下。吴伯自己也笑：“是挺齐整，就是闻着没咱田里的味儿。”阿禾补一句：“摆摊图省事可以，自家吃还是现摘的香。”",
+            "reward": 0
+          },
+          {
+            "id": "pick-fresh",
+            "label": "转身去田里现摘",
+            "action": "turn",
+            "outcome": "你转身钻进菜垄，现摘一把递过去。阿禾掰开看了看：“你看，这垄的甜，那垄的脆，哪能一个模子。”吴伯点点头，把标准包摞回墙根。",
+            "reward": 0
+          }
+        ]
+      }
+    }
+  ]
+}

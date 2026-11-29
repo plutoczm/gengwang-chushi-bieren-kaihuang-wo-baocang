@@ -1,0 +1,51 @@
+{
+  "source": {
+    "id": "mogging-word-of-year",
+    "name": "Mogging（碾压式胜出）",
+    "url": "https://epaper.gmw.cn/wzb/html/content/202611/11/content_30021.html",
+    "platform": "光明网《文摘报》转载《文汇报》（已核验）",
+    "publisher": "《文汇报》余润坤；光明网《文摘报》转载",
+    "references": [],
+    "discoveredAt": "2026-11-23T02:55:00.000Z",
+    "verifiedAt": "2026-11-23T03:19:30.000Z",
+    "context": "柯林斯英语词典2026年11月3日公布年度词汇mogging；光明网《文摘报》11月11日转载《文汇报》余润坤稿，称其释义为在容貌、气场、状态等维度明显压过他人，语料库使用频率一年增长210%，使用者集中在Z世代和α世代。",
+    "meaning": "指一方优势过大，让另一方在对比中显得黯然失色；常带戏谑，也折射社交媒体里的比较焦虑。语义已从外貌比较扩展到比赛、游戏、作品等广泛场景。",
+    "adaptation": "把‘碾压式胜出’换成村口灵兽比试：老鸭气势太足，新来的小兽不肯出场。只借用‘一方明显压过另一方’的处境，改成两条温和分支：替小兽壮胆，或请周婶把老鸭抱后半步重新量线。不评价外貌，不使用原报道措辞、图片或视频。限时建议至12月20日。",
+    "validUntil": "2026-12-20T00:00:00.000Z",
+    "safety": "reviewed-safe",
+    "mediaRights": "no-external-media",
+    "rightsBasis": "光明网版面、文汇报原文及配图的权利未取得。草稿只采用‘优势悬殊导致一方退场’的通用情境，使用原创灵兽、村民、对白和动作，未下载、复用或改编任何媒体，也未引用原文句子。"
+  },
+  "generation": "qoder",
+  "createdAt": "2026-11-23T03:19:59.587Z",
+  "event": {
+    "id": "mogging-word-of-year",
+    "category": "spirit",
+    "trigger": "ranch-visit",
+    "title": "灵兽不肯出场",
+    "dialogue": "围场里新来的小兽刚站到白线前，对面的老鸭把脖子一伸，它立刻缩回栏后。看场的周婶敲敲木栏：「这还比什么？人家往那一站，它自己先认输了。」",
+    "cooldownMs": 1800000,
+    "window": {
+      "startsAt": "2026-11-23T03:19:30.000Z",
+      "endsAt": "2026-12-20T00:00:00.000Z"
+    },
+    "origin": "adapted",
+    "sourceId": "mogging-word-of-year",
+    "choices": [
+      {
+        "id": "cheer-beast",
+        "label": "在栏外蹦两下，给它壮胆",
+        "action": "hop",
+        "outcome": "你在栏外蹦了两下，小兽盯着你的脚，慢慢把脑袋探出来。周婶笑：「输赢另说，敢站回去就算它赢了一半。」",
+        "reward": 0
+      },
+      {
+        "id": "move-line",
+        "label": "请周婶把老鸭抱后半步",
+        "action": "tap",
+        "outcome": "周婶把老鸭抱到新画的线后，又给小兽量了条近些的起跑线。「比试是比试，总得让两边都愿意站进来。」",
+        "reward": 0
+      }
+    ]
+  }
+}

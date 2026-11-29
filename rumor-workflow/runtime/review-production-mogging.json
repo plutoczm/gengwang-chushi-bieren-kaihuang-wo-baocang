@@ -1,0 +1,6 @@
+{
+  "scope": "production",
+  "reviewer": "Qoder 内容审查（用户授权发布）",
+  "notes": "用户 2026-11-24 确认接入公开奇闻包。核对光明网文摘报转载文汇报记录，只借用“优势悬殊导致一方退场”的通用情境；小兽、老鸭、周婶、量线和两条温和分支均为原创，不评价外貌，未使用原报道措辞、图片或视频。两项奖励均为零，不影响灵兽属性；窗口至 2026-12-20。",
+  "checks": { "structure": true, "source": true, "content": true, "rights": true, "economy": true }
+}

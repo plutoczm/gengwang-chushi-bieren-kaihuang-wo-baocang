@@ -1,0 +1,6 @@
+{
+  "scope": "production",
+  "reviewer": "Qoder 内容审查（用户授权发布）",
+  "notes": "用户 2026-11-24 确认接入公开奇闻包。核对橡皮鸭调试法专题站与书目交叉引用，只采用“向无生命对象逐步解释”的通用方法；吴伯、泥鸭、巡路顺序和两条分支均为原创，未使用原站、书籍的图片、录音或引文。一条分支奖励一枚灵石，仍在上限内且不改变主线；窗口至 2026-12-20。",
+  "checks": { "structure": true, "source": true, "content": true, "rights": true, "economy": true }
+}

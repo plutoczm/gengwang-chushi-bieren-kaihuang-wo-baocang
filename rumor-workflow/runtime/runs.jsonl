@@ -1,0 +1,135 @@
+{"at":"2026-11-23T01:50:39.529Z","step":"draft","status":"success","sourceId":"big-water-watering-can","generation":"qoder","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\draft-big-water-watering-can-2026-11-23.json"}
+{"at":"2026-11-23T01:50:52.784Z","step":"check-source-url","status":"success","id":"big-water-watering-can","url":"https://hb.dzwww.com/p/paV5iLTKPG4.html","httpStatus":200}
+{"at":"2026-11-23T01:50:53.292Z","step":"check-source-url","status":"success","id":"big-water-watering-can","url":"https://k.sina.cn/article_5953189932_162d6782c067052f5y.html?from=health","httpStatus":200}
+{"at":"2026-11-23T01:51:34.697Z","step":"web-search","status":"success","queries":["2026 11月 网络热梗 流行语 近期 11月 网络用语 中国 大陆 热梗","2026年11月 网络热梗 走红 流行语 11月 中国 青年 报道","2026 喝大水 长安二球 北京青年报 11月 抖音 喝大水 原视频","2026 11 热梗 不烧心 大众网 于春沣 起源","site:douyin.com/video 长安二球 大水理论 喝大水 长安二球","2026 11月 手搓经济 词源 自制 手搓 人民网 新华网 中国青年报","2026 \"喝大水\" \"长安二球\" 抖音 分享 长安二球 site:douyin.com OR site:jiumodiary.com"],"reason":"7 次 WebSearch 均返回结果。检索摘要仅作线索。"}
+{"at":"2026-11-23T01:49:40.348Z","step":"web-fetch","status":"success","sourceId":"big-water-watering-can","url":"https://hb.dzwww.com/p/paV5iLTKPG4.html","reason":"读到海报新闻转载的界面新闻正文，核对 10 月 28 日、传播时间线、长安二球归因及用法。"}
+{"at":"2026-11-23T01:49:39.828Z","step":"web-fetch","status":"success","sourceId":"big-water-watering-can","url":"https://k.sina.cn/article_5953189932_162d6782c067052f5y.html?from=health","reason":"读到新浪刊载的顶尖广告正文，交叉核对账号、出圈用法及日期。"}
+{"at":"2026-11-23T01:49:40.771Z","step":"web-fetch","status":"success","name":"不烧心","url":"https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpt0972496.shtml","reason":"读到共青团中央转载页，可核实流传含义和短剧类型。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"verify-original-post","status":"failed","sourceId":"big-water-watering-can","reason":"定向搜索及两篇已读正文未提供可核实的抖音首发视频直链。起源只记录为媒体具名归因，首发原件及权利未核实。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"candidate-screen","status":"skipped","name":"不烧心","reason":"两条线索只追溯到一类 AI 美食短剧，未能确认首发作品、直接出处和原作者。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"candidate-screen","status":"skipped","name":"手搓经济","reason":"只有用法与一般演变的线索，未锁定具体近期首发或可追溯作者。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"candidate-screen","status":"skipped","name":"其他宽搜结果","reason":"未继续追踪涉及真人身体评议、性暗示及争议的线索，以及与村庄场景不贴合或缺可靠出处的榜单词条。灾难、隐私和骚扰不纳入选题。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"browser","status":"skipped","reason":"已通过 WebFetch 阅读 3 篇公开正文，未使用浏览器重复访问。未用登录或绕过访问限制的方式查首发。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"media","status":"skipped","sourceId":"big-water-watering-can","reason":"视频、截图和配图的许可未核明，只写原创对白和动作。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"model-api","status":"skipped","sourceId":"big-water-watering-can","reason":"本轮由会话内 Qoder 写作并经 stage 校验，未使用外部模型接口。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"candidate-validation","status":"success","sourceId":"big-water-watering-can","reason":"stage 和 check-source 成功。isRumorEvent 与内存 isRumorPack 验证通过。两条不同动作分支，奖励均为 0，限时结束与来源一致；npm test 22 项通过，候选不在公开包中。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"publish","status":"skipped","publishedPackages":0,"reason":"本轮仅生成待人工审核候选。未调用审批和发布，公开最新版 SHA-256 前后相同。"}
+{"at":"2026-11-23T01:51:34.697Z","step":"manual-rumor-run","status":"success","sourceId":"big-water-watering-can","candidates":1,"publishedPackages":0,"reason":"保存《大壶绕不过小田埂》，保留首发核查缺口，等待人工审核。"}
+{"at":"2026-11-23T01:54:05.576Z","step":"approve","status":"success","sourceId":"big-water-watering-can","reviewer":"Qoder 本地集成验收","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\approval-local-big-water.json"}
+{"at":"2026-11-23T01:54:05.677Z","step":"publish","status":"published","version":2,"sourceId":"big-water-watering-can","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\e2e-feed\\latest.json"}
+{"at":"2026-11-23T01:54:05.766Z","step":"validate","status":"success","version":2,"path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\e2e-feed\\latest.json"}
+{"at":"2026-11-23T01:56:54.792Z","step":"approve","status":"success","sourceId":"big-water-watering-can","reviewer":"Qoder 本地集成验收","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\approval-local-big-water.json"}
+{"at":"2026-11-23T01:56:54.923Z","step":"publish","status":"skipped","version":2,"sourceId":"big-water-watering-can","reason":"already-published"}
+{"at":"2026-11-23T01:56:55.070Z","step":"validate","status":"success","version":1,"path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-23T01:57:05.117Z","step":"publish","status":"failure","reason":"集成验收审批只能写入本地运行目录内的隔离内容包。"}
+{"at":"2026-11-23T02:01:34.142Z","step":"validate","status":"success","version":1,"path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\dist\\rumors\\latest.json"}
+{"at":"2026-11-23T02:04:30.316Z","step":"draft","status":"success","sourceId":"big-water-watering-can","generation":"qoder","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\draft-big-water-watering-can-2026-11-23.json"}
+{"at":"2026-11-23T02:04:30.419Z","step":"approve","status":"success","sourceId":"big-water-watering-can","reviewer":"Qoder 本地集成验收","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\approval-local-big-water.json"}
+{"at":"2026-11-23T02:04:30.518Z","step":"publish","status":"published","version":2,"sourceId":"big-water-watering-can","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\e2e-v2\\latest.json"}
+{"at":"2026-11-23T02:04:30.613Z","step":"validate","status":"success","version":2,"path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\e2e-v2\\latest.json"}
+{"at":"2026-11-23T03:19:59.492Z","step":"draft","status":"success","sourceId":"layered-subsidy-roast-potato","generation":"qoder","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\draft-layered-subsidy-roast-potato-2026-11-23.json"}
+{"at":"2026-11-23T03:19:59.590Z","step":"draft","status":"success","sourceId":"mogging-word-of-year","generation":"qoder","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\draft-mogging-word-of-year-2026-11-23.json"}
+{"at":"2026-11-23T03:20:03.350Z","step":"check-source-url","status":"success","id":"layered-subsidy-roast-potato","url":"https://news.china.com/socialgd/10000169/20261110/49858908_all.html","httpStatus":200}
+{"at":"2026-11-23T03:20:04.738Z","step":"check-source-url","status":"success","id":"mogging-word-of-year","url":"https://epaper.gmw.cn/wzb/html/content/202611/11/content_30021.html","httpStatus":200}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-search","status":"success","queries":["2026年11月 网络热梗 主流媒体报道（上一轮检索）","哈尔滨 烤地瓜 1688 8元（上一轮检索）","2026年11月 热梗 盘点（上一轮检索）"],"reason":"上一轮 3 次 WebSearch 均返回结果；原始查询串未逐字留存，按结果用途归类。检索摘要仅作线索。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-fetch","status":"failed","url":"https://m.sohu.com/a/1100578097_121124703/?pvid=000115_3w_a","reason":"fetch failed，未取得正文，未据此采纳。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-fetch","status":"failed","url":"https://www.sohu.com/a/1100578097_121124703","reason":"重试仍 fetch failed，未取得正文。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-fetch","status":"failed","url":"https://m.toutiao.com/article/7706654161529602594/","reason":"返回 302 重定向；未跟随，未据此采纳。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-fetch","status":"success","url":"https://k.sina.cn/article_7096020433_1a6f4add106801rs7w.html","reason":"读到「AI透视镜」2026-11-09 稿，页面标注内容由AI生成；仅作线索，未单独作为来源。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-fetch","status":"success","url":"https://k.sina.cn/article_7096020433_1a6f4add106801rsbk.html","reason":"读到同一聚合号的续稿，标注内容由AI生成；仅作线索，未单独作为来源。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-search","status":"success","query":"Mogging 柯林斯词典 2026年度词汇 新京报 报道","reason":"返回光明网《文摘报》、Vista看天下、新浪释义等；未找到新京报专稿，改用光明网正文核验。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-search","status":"success","query":"烤地瓜 1688 哈尔滨 极目新闻 生活报 黑龙江日报 采访","reason":"返回哈尔滨日报原视频归因、中华网与羊城晚报转载；未找到极目/生活报专稿。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-fetch","status":"failed","url":"https://www.toutiao.com/article/7706654161529602594/?&source=m_redirect","reason":"页面返回混淆脚本，未取得可读正文，未据此采纳。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-fetch","status":"success","sourceId":"layered-subsidy-roast-potato","url":"https://news.china.com/socialgd/10000169/20261110/49858908_all.html","reason":"读到正文，确认11月9日哈尔滨日报视频、1688/1000/600/80/8 数字链、摊主未具名及11月10日热榜。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"web-fetch","status":"success","sourceId":"mogging-word-of-year","url":"https://epaper.gmw.cn/wzb/html/content/202611/11/content_30021.html","reason":"读到《文摘报》2026-11-11 07版正文，确认柯林斯11月3日公布、释义、210%增幅及Z/α世代。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"candidate-screen","status":"success","name":"层层补贴烤地瓜","reason":"AI聚合稿只作线索；改以中华网转述的哈尔滨日报视频为来源，原视频未直取，摊主未具名，游戏内使用原创数字与人物。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"candidate-screen","status":"success","name":"Mogging（碾压式胜出）","reason":"以光明网《文摘报》转载《文汇报》为可核实来源；转写为灵兽比试，不评价外貌。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"media","status":"skipped","sourceIds":["layered-subsidy-roast-potato","mogging-word-of-year"],"reason":"未下载、复用或改编任何第三方图片、视频或音频；只写原创对白和动作。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"model-api","status":"skipped","sourceIds":["layered-subsidy-roast-potato","mogging-word-of-year"],"reason":"由会话内 Qoder 写作并经 stage 校验，未使用外部模型接口。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"candidate-validation","status":"success","sourceIds":["layered-subsidy-roast-potato","mogging-word-of-year"],"reason":"两份草稿均通过 stage 的 isRumorEvent 与来源元数据校验，check-source 均返回 HTTP 200；两条分支动作不同，奖励均为 0；窗口至 2026-12-20；公开包 SHA-256 前后相同。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"publish","status":"skipped","publishedPackages":0,"reason":"本轮只生成待人工审核候选；未调用 approve/publish，public/rumors/latest.json 哈希前后相同。"}
+{"at":"2026-11-23T03:20:43.752Z","step":"manual-rumor-run","status":"success","candidates":3,"added":2,"publishedPackages":0,"reason":"待审候选共 3 条：大壶、烤薯、灵兽不肯出场；本轮新增 2 条，均保持 requires-human-review。"}
+{"at":"2026-11-23T12:27:35.485Z","step":"check-source-url","status":"success","id":"not-heartburn-stall","url":"https://m.thepaper.cn/newsDetail_forward_34288549","httpStatus":200}
+{"at":"2026-11-23T12:27:37.783Z","step":"check-source-url","status":"success","id":"not-heartburn-stall","url":"https://www.thepaper.cn/newsDetail_forward_34288549","httpStatus":200}
+{"at":"2026-11-23T12:27:38.234Z","step":"check-source-url","status":"success","id":"handmade-village-cart","url":"https://news.yunnan.cn/system/2026/06/29/034060412.shtml","httpStatus":200}
+{"at":"2026-11-23T12:27:41.420Z","step":"draft","status":"success","sourceId":"not-heartburn-stall","generation":"qoder","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\draft-not-heartburn-stall-2026-11-23.json"}
+{"at":"2026-11-23T12:27:41.779Z","step":"draft","status":"success","sourceId":"handmade-village-cart","generation":"qoder","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\draft-handmade-village-cart-2026-11-23.json"}
+{"at":"2026-11-23T12:27:48.944Z","step":"validate","status":"success","version":1,"path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-23T12:27:59.000Z","step":"web-search","status":"success","query":"不烧心 AI短剧 台词 来源 2026","reason":"返回新浪财经2026-11-05解释稿、澎湃2026-10-20评论及对央广网2026-10-04《看丹观察》的引用；选用可直取的澎湃评论页。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"web-search","status":"success","query":"\"手搓\" 年轻人 2026 中国青年报 报道 手搓经济","reason":"返回人民日报海外版2026-06-29（云南网转载）、新浪2026-07-08与09-09转载、网易10-14引用；选用云南网原文页。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"web-search","status":"success","query":"\"好柿含量超标\" 北京青年报 2026 微博 柿子","reason":"返回北青报视频与人民网陕西频道2026-01-06微博；因距本轮逾10个月，按近期要求跳过。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"web-fetch","status":"success","sourceId":"not-heartburn-stall","url":"https://m.thepaper.cn/newsDetail_forward_34288549","reason":"读到2026-10-20 11:27正文，作者苏斯楠，确认台词在多个AI短剧餐饮摊贩口中出现并成为全网热梗，文中引述央广网《看丹观察》；未直取短剧原片。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"web-fetch","status":"success","sourceId":"handmade-village-cart","url":"https://news.yunnan.cn/system/2026/06/29/034060412.shtml","reason":"读到2026-06-29 18:01正文，来源人民网－人民日报海外版，作者辛艳艳，确认手搓经济的定义与案例。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"web-fetch","status":"failed","url":"https://cj.sina.cn/articles/view/7879776328/1d5abd84806802gvik","reason":"返回302重定向，redirect 限制下未取得正文；未据此采纳。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"web-fetch","status":"success","url":"https://cj.sina.com.cn/articles/view/7879776328/1d5abd84806802gvik","reason":"改取最终域名后读到2026-11-05短剧梗解释稿，仅作背景交叉核对，未写入本轮来源。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"candidate-screen","status":"success","name":"不烧心","reason":"以澎湃号经济观察网评论为可核实来源；转写为两家煎饼摊的用料与价目分歧，不推进主线、不改经营数值。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"candidate-screen","status":"success","name":"手搓","reason":"以人民日报海外版报道为可核实来源；转写为建造区老秦用边角料做小推车，不产生真实建造或经济结算。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"candidate-screen","status":"skipped","name":"好柿含量超标","reason":"来源可核，但2026-01-06首轮传播距本轮超过10个月，不满足近期要求。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"candidate-screen","status":"skipped","name":"厉娜体、不舒服文学","reason":"涉及真实人物私交或争议，按隐私与骚扰边界跳过。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"candidate-screen","status":"skipped","name":"2026北极熊","reason":"源头为2023年AI合成图叠加核灾变恐怖叙事，作者与媒体权利不明，跳过。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"candidate-screen","status":"skipped","name":"雪山救狐狸","reason":"与项目内权利待核的酱板鸭角色重叠，原片授权不明，跳过。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"candidate-screen","status":"skipped","name":"前额叶友好","reason":"仅见聚合页与互相矛盾的起源说法，无法确认首发与作者，跳过。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"source-registration","status":"success","sourceIds":["not-heartburn-stall","handmade-village-cart"],"reason":"新增两条 verified 记录，字段通过 validSource；未改动既有条目。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"media","status":"skipped","sourceIds":["not-heartburn-stall","handmade-village-cart"],"reason":"未下载、复用或改编任何第三方图片、视频、音频或短剧画面；只写原创对白和动作。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"model-api","status":"skipped","sourceIds":["not-heartburn-stall","handmade-village-cart"],"reason":"由会话内 Qoder 写作并经 stage 校验，未设置或调用外部模型凭证。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"browser","status":"skipped","reason":"本轮未使用 Browser 工具；核验由 WebSearch、WebFetch 与 check-source 完成。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"check-source","status":"success","sourceIds":["not-heartburn-stall","handmade-village-cart"],"reason":"主链接与参考链接均在 redirect:error 下返回 HTTP 200。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"candidate-validation","status":"success","sourceIds":["not-heartburn-stall","handmade-village-cart"],"reason":"两份草稿通过 isRumorEvent、来源一致性与奖励断言；各2分支、动作不同、奖励均为0；窗口分别至2026-12-20与2027-01-05；public 包哈希不变；npm test 27/27。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"publish","status":"skipped","publishedPackages":0,"reason":"未调用 approve/publish；public/rumors/latest.json 仍为 v1/6 事件，SHA-256 e3f3168b…f7b0a 前后相同。"}
+{"at":"2026-11-23T12:27:59.000Z","step":"manual-rumor-run","status":"success","candidates":2,"added":2,"publishedPackages":0,"pendingTotal":5,"reason":"新增《贵两文，吃完不烧心》《边角料手搓的小车》，保持 requires-human-review；连同既有三份共5份待人工审核。"}
+{"at":"2026-11-24T11:55:27.945Z","step":"draft","status":"success","sourceId":"rubber-duck-debugging","generation":"qoder","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\draft-rubber-duck-debugging-2026-11-24.json"}
+{"at":"2026-11-24T11:55:39.216Z","step":"approve","status":"success","sourceId":"big-water-watering-can","reviewer":"Qoder 内容审查（用户授权发布）","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\approval-production-big-water.json"}
+{"at":"2026-11-24T11:55:39.303Z","step":"approve","status":"success","sourceId":"handmade-village-cart","reviewer":"Qoder 内容审查（用户授权发布）","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\approval-production-handmade.json"}
+{"at":"2026-11-24T11:55:39.391Z","step":"approve","status":"success","sourceId":"layered-subsidy-roast-potato","reviewer":"Qoder 内容审查（用户授权发布）","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\approval-production-layered.json"}
+{"at":"2026-11-24T11:55:39.478Z","step":"approve","status":"success","sourceId":"mogging-word-of-year","reviewer":"Qoder 内容审查（用户授权发布）","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\approval-production-mogging.json"}
+{"at":"2026-11-24T11:55:39.564Z","step":"approve","status":"success","sourceId":"not-heartburn-stall","reviewer":"Qoder 内容审查（用户授权发布）","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\approval-production-not-heartburn.json"}
+{"at":"2026-11-24T11:55:39.650Z","step":"approve","status":"success","sourceId":"rubber-duck-debugging","reviewer":"Qoder 内容审查（用户授权发布）","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\rumor-workflow\\runtime\\approval-production-rubber-duck.json"}
+{"at":"2026-11-24T11:55:42.637Z","step":"publish","status":"published","version":2,"sourceId":"big-water-watering-can","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-24T11:55:42.728Z","step":"publish","status":"published","version":3,"sourceId":"handmade-village-cart","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-24T11:55:42.819Z","step":"publish","status":"published","version":4,"sourceId":"layered-subsidy-roast-potato","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-24T11:55:42.909Z","step":"publish","status":"published","version":5,"sourceId":"mogging-word-of-year","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-24T11:55:43.001Z","step":"publish","status":"published","version":6,"sourceId":"not-heartburn-stall","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-24T11:55:43.095Z","step":"publish","status":"published","version":7,"sourceId":"rubber-duck-debugging","path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-24T11:55:45.599Z","step":"validate","status":"success","version":7,"path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-24T12:26:25.515Z","step":"validate","status":"success","version":7,"path":"D:\\Projects\\梗王出世：别人开荒我爆仓\\public\\rumors\\latest.json"}
+{"at":"2026-11-24T12:26:54.403Z","step":"web-search","status":"success","queries":["2026年11月 网络热梗 流行语 盘点 中国","2026年11月 抖音 热梗 走红 报道","2026 11月 微博 热搜 梗 年轻人","狗熊哆嗦毛 山东 鼓子秧歌 报道 2026","奶绿波 绿色货车尾灯 堵车 梗 2026 报道","学功夫练武术 师父教我扎马步 热梗 来源 2026 报道","闪身步 花鼓灯 赵铁春 2026 报道","闪身步 安徽花鼓灯 走红 2026年11月 新闻","胆子真是肥嘟嘟的 梗 来源 2026 报道","低山臭水遇知音 梗 来源 2026 报道"],"reason":"10 次 WebSearch 均返回结果；检索摘要仅作线索，事实以 WebFetch 正文核对为准。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"web-fetch","status":"success","sourceIds":["yangge-shiver-step"],"url":"https://www.dzwww.com/news/sdnews/202611/t20261117_18309928.htm","reason":"读到海报新闻 2026-11-17 15:09 正文，作者李强；核对明文军 11 月 14 日《开讲啦》讲述、商河鼓子秧歌来源、2006 年国家级非遗与先沉后弹的动作要领。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"web-fetch","status":"success","sourceIds":["yangge-shiver-step","huagudeng-sidestep"],"url":"https://epaper.gmw.cn/gmrb/html/content/202611/04/content_29048.html","reason":"读到光明日报 2026-11-04 第 13 版评论，作者朱怡淼；核对狗熊哆嗦毛与闪身步同批走红、赵铁春 2018 年前后教学视频来源。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"web-fetch","status":"success","sourceIds":["yangge-shiver-step"],"url":"https://sdxw.iqilu.com/share/YS0yMS0xNzQ5MTgyNQ.html","reason":"读到闪电新闻 2026-11-15 23:59 正文，记者郭美君等；交叉核对央视《开讲啦》与山东鼓子秧歌来源。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"web-fetch","status":"success","sourceIds":["huagudeng-sidestep"],"url":"https://m.thepaper.cn/newsdetail_forward_34477333","reason":"读到澎湃新闻 2026-11-13 17:38 正文，来源蚌埠发布、记者何沛；核对闪身步出自蚌埠花鼓灯、9 月短视频走红及两岸模仿。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"web-fetch","status":"success","sourceIds":["huagudeng-sidestep"],"url":"https://www.sina.cn/news/detail/5356750655980409.html","reason":"读到 2026-10-22 09:25 微博认证账号“生活这一刻”（北京广播电视台生活频道）帖文；确认赵铁春在安徽花鼓灯教学中录制“闪身步”“浪子踢球”，并回应走红。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-screen","status":"success","name":"狗熊哆嗦毛（鼓子秧歌动律）","reason":"以大众网·海报新闻为主来源，光明日报和闪电新闻交叉核对；转写为打谷场抖谷穗，机制建议常驻，窗口至 2027-01-05，不改收成或经济。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-screen","status":"success","name":"闪身步（花鼓灯步法）","reason":"以光明日报评论为主来源，澎湃新闻和新浪认证账号交叉核对；转写为村口窄道错身让担，机制建议常驻，窗口至 2027-01-05，不改道路、碰撞或经营数值。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-screen","status":"skipped","name":"奶绿波","reason":"检索结果指向明绿液或古井贡酒商业广告与已注册商标，原始广告牌照片和品牌视觉权利不明；跳过。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-screen","status":"skipped","name":"学功夫练武术","reason":"核心绑定歌曲与歌词，音乐、歌词和原视频权利未取得，且缺少可直取的主流具名报道；跳过。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-screen","status":"skipped","name":"胆子真是肥嘟嘟的","reason":"检索结果并存外卖骑手对话与艺人直播两种起源说法，互相冲突且缺少可核实首发；跳过。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-screen","status":"skipped","name":"低山臭水遇知音","reason":"检索结果主要指向综艺或艺人互动，涉及真实人物私交与节目片段，起源说法不一；跳过。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-screen","status":"skipped","name":"厉娜体","reason":"检索结果绑定真实艺人私交与节目片段，按隐私与骚扰边界跳过。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-screen","status":"skipped","name":"2026北极熊","reason":"检索结果指向 AI 合成图叠加核灾变叙事，作者与媒体权利不明；跳过。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-screen","status":"skipped","name":"其他宽搜结果","reason":"未继续追踪涉及真人身体评议、性暗示、灾难、隐私、骚扰或无法确认出处的榜单词条。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"browser","status":"skipped","reason":"本轮未使用 Browser 工具；核验由 10 次 WebSearch 与 5 次 WebFetch 完成，未用登录或绕过访问限制的方式查首发。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"media","status":"skipped","sourceIds":["yangge-shiver-step","huagudeng-sidestep"],"reason":"未下载、复用或改编任何第三方图片、视频、音频或节目片段；只写原创对白和动作。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"model-api","status":"skipped","sourceIds":["yangge-shiver-step","huagudeng-sidestep"],"reason":"由会话内 Qoder 写作并经本地结构校验，未设置或调用外部模型凭证。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"source-registration","status":"success","sourceIds":["yangge-shiver-step","huagudeng-sidestep"],"reason":"两条加入 sources.json 的 unverifiedCandidates，未加入 verified；保持待人工五项审查，不具备发布前置条件。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"candidate-validation","status":"success","sourceIds":["yangge-shiver-step","huagudeng-sidestep"],"reason":"isRumorEvent 两条均通过，isRumorPack 组合包通过；各 2 分支、动作不同、奖励均为 0；窗口至 2027-01-05；来源字段长度、HTTPS、日期与排除词检查通过。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"unit-test","status":"success","reason":"npm test 38/38 通过；本轮未修改 src，仅新增候选文件与待审来源记录。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"publish","status":"skipped","publishedPackages":0,"reason":"未调用 approve/publish；public/rumors/latest.json 仍为 v7/12 事件，SHA-256 6f888ffd…a750db 前后相同。"}
+{"at":"2026-11-24T12:26:54.404Z","step":"manual-rumor-run","status":"success","candidates":2,"added":2,"publishedPackages":0,"pendingTotal":9,"reason":"新增《打谷场上的哆嗦步》《窄道上的闪身步》，保持 requires-human-review；连同既有候选共 9 条，未进入公开包。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"web-search","status":"success","queries":["2026年11月 网络热梗 流行语 走红 主流媒体报道","2026年11月 抖音 热梗 年轻人 走红 新闻 报道","2026 11月 新梗 网络流行语 含义 出处 澎湃 光明网","养龙虾 OpenClaw 梗 AI智能体 2026 报道 出处","仅用0秒接受自己的新身份 梗 出处 2026 报道","夯爆了 网络流行语 2026 出处 媒体报道","预制娃 梗 出处 2026年11月 报道 预制","2026年11月 农事 种植 摆摊 小摊 走红 网络 梗 报道 年轻人"],"reason":"8 次 WebSearch 均返回结果；检索摘要只作线索，事实以 WebFetch 正文核对为准。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"web-fetch","status":"success","name":"摊主舞者（摆摊跳舞引流）","url":"https://hunan.voc.com.cn/news/202611/34260738.html","reason":"读到华声在线 2026-11-15 正文，作者曹茜茜、通讯员马小婷；核对长沙牛津街夜市两名舞蹈毕业生摊前跳舞招徕、社区免费摊位与街道办执照。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"web-fetch","status":"success","name":"预制XX（标准化去个性）","url":"https://jyt.ah.gov.cn/content/article/40778280","reason":"读到安徽省教育厅 2025-12-31 转载《咬文嚼字》2025 十大流行语正文，确认预制XX释义与去个性化引申义。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"web-fetch","status":"success","name":"养龙虾（OpenClaw）交叉核对","url":"https://cbgc.scol.com.cn/news/7361613","reason":"读到川观新闻 2026-03-09 正文，确认养龙虾指本地 AI 智能体 OpenClaw、因图标得名；仅作背景核对，未采纳。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"web-fetch","status":"failed","name":"养龙虾（腾讯新闻）","url":"https://view.inews.qq.com/a/20261012A0BBQ600/","reason":"返回 307 跳转至 news.qq.com，本轮未跟随跳转、未据此采纳已有事实以川观新闻为准。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"candidate-screen","status":"skipped","name":"养龙虾（OpenClaw）","reason":"热度在 2026 年初，绑定真实商业产品、开源项目名与红色龙虾图标，权利与商标边界不清，不满足近期与低权利风险要求。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"candidate-screen","status":"skipped","name":"仅用0秒接受自己的新身份","reason":"源头为校园未成年人搞笑短视频，出现多套互相冲突的账号与起源说法，按未成年人识别与出处不可核边界跳过。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"candidate-screen","status":"skipped","name":"夯爆了","reason":"2026 年初爆火且与春晚/央视晚会绑定，涉及真实艺人舞台表演与节目片段，近期性弱、权利边界不清，跳过。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"candidate-screen","status":"skipped","name":"素颜巴黎、厉娜体、王源反差梗","reason":"涉及真实人物身体评议、私交与节目片段，按隐私与骚扰边界跳过。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"candidate-screen","status":"skipped","name":"2026北极熊、其他宽搜结果","reason":"AI 合成图叠加灾难叙事、灾难/隐私/骚扰词条及无法确认首发的榜单词条不纳入选题。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"browser","status":"skipped","reason":"本轮未使用 Browser 工具；核验由 8 次 WebSearch 与 3 次成功 WebFetch 完成，未用登录或绕过访问限制查首发。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"media","status":"skipped","reason":"未下载、复用或改编任何第三方图片、视频、音频或报道配图；两条候选只写原创对白与动作。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"model-api","status":"skipped","reason":"本轮由会话内 Qoder 改写并经本地结构校验，未设置或调用外部模型凭证。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"source-registration","status":"success","sourceIds":["stall-dancer-20261128","premade-standard-20261128"],"reason":"两条加入 sources.json 的 unverifiedCandidates，未加入 verified；保持待人工五项审查，不具备发布前置条件。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"candidate-validation","status":"success","sourceIds":["stall-dancer-20261128","premade-standard-20261128"],"reason":"isRumorEvent 两条通过，内存 isRumorPack 通过；各 2 分支、动作不同、奖励均为 0；来源 safety=reviewed-safe、mediaRights=no-external-media；脚本见 .planning/hot-meme-candidates-2026-11-28/validate.mjs。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"unit-test","status":"success","reason":"npm test 45/45 通过；本轮未修改 src，仅新增待审候选与来源记录。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"publish","status":"skipped","publishedPackages":0,"reason":"未调用 approve/publish；public/rumors/latest.json 仍为 v7/12 条，SHA-256 6f888ffd…a750db 前后相同。"}
+{"at":"2026-11-28T15:14:03.537Z","step":"manual-rumor-run","status":"success","candidates":2,"added":2,"publishedPackages":0,"reason":"新增《摊前跳一段》《现收还是标准包》，保持 requires-human-review；等待人工结构、来源、内容、权利、经济五项审查。"}

@@ -1,0 +1,6 @@
+{
+  "scope": "integration",
+  "reviewer": "Qoder 本地集成验收",
+  "notes": "仅批准隔离 HTTP 测试。核对海报新闻和新浪来源记录，采用原创吴伯对白和空壶情节，无原视频、图像、配乐或原口号。两个分支均为零灵石，均不改变照料、等级或主线。正式发布仍待人工确认。",
+  "checks": { "structure": true, "source": true, "content": true, "rights": true, "economy": true }
+}

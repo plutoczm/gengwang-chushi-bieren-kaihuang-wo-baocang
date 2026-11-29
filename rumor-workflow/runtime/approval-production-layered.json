@@ -1,0 +1,67 @@
+{
+  "draft": {
+    "source": {
+      "id": "layered-subsidy-roast-potato",
+      "name": "层层补贴烤地瓜",
+      "url": "https://news.china.com/socialgd/10000169/20261110/49858908_all.html",
+      "platform": "哈尔滨日报（原视频）；中华网转载（已核验）",
+      "publisher": "哈尔滨日报；中华网转载（原视频未直取，摊主未具名）",
+      "references": [],
+      "discoveredAt": "2026-11-23T02:55:00.000Z",
+      "verifiedAt": "2026-11-23T03:19:30.000Z",
+      "context": "2026年11月9日哈尔滨日报发布街头烤薯摊视频，摊主用喇叭喊出原价1688元、国补1000元、省补600元、店补80元、到手8元；羊城晚报等转载，11月10日登上头条热榜。中华网转述称摊主身份和具体位置未披露，实际售价8元，所谓原价与补贴是玩笑话术；本轮未直取哈尔滨日报原视频。",
+      "meaning": "把电商大促的‘原价—补贴—到手价’话术搬到街边小摊，用夸张的数字落差制造反差；大家买的是街头幽默和情绪价值，不是真打折。",
+      "adaptation": "只借用‘层层补贴’的话术结构，数字、名目、人物和道具全部原创：虚构摊主赵婶、烤薯、木牌，原价八百八十八文，村口补五百、集市补三百、摊上让七十，到手十八文。不出现原视频、摊主形象、‘爱马仕’等品牌或原口号。限时建议至12月20日。",
+      "validUntil": "2026-12-20T00:00:00.000Z",
+      "safety": "reviewed-safe",
+      "mediaRights": "no-external-media",
+      "rightsBasis": "哈尔滨日报原视频、摊主肖像及转载配图的权利未取得。草稿只采用‘原价—多层补贴—到手价’的通用话术结构，使用原创人物、数字、道具和对白，未下载、复用或改编任何媒体，也未照抄原口号。"
+    },
+    "generation": "qoder",
+    "createdAt": "2026-11-23T03:19:59.489Z",
+    "event": {
+      "id": "layered-subsidy-roast-potato",
+      "category": "stall",
+      "trigger": "sale",
+      "title": "层层让利的烤薯",
+      "dialogue": "卖烤薯的赵婶把木牌一翻：原价八百八十八文，村口补五百，集市补三百，摊上再让七十，到手十八文。她自己也绷不住，笑了一声。「别当真，炉子里就这个价。你听个响，我卖个热乎。」",
+      "cooldownMs": 1800000,
+      "window": {
+        "startsAt": "2026-11-23T03:19:30.000Z",
+        "endsAt": "2026-12-20T00:00:00.000Z"
+      },
+      "origin": "adapted",
+      "sourceId": "layered-subsidy-roast-potato",
+      "choices": [
+        {
+          "id": "raise-board",
+          "label": "帮她把木牌举高",
+          "action": "lift",
+          "outcome": "你把木牌举过摊棚，赵婶趁势把价目念得抑扬顿挫。围过来的人笑成一片，她塞给你一只烤薯：「吆喝归吆喝，钱还是十八文。」",
+          "reward": 0
+        },
+        {
+          "id": "ask-real-price",
+          "label": "敲敲木牌，请她写清实价",
+          "action": "tap",
+          "outcome": "赵婶把木牌翻到背面，只写「十八文一只」。「早该这么写。热闹是添头，价钱得让人看明白。」",
+          "reward": 0
+        }
+      ]
+    }
+  },
+  "review": {
+    "scope": "production",
+    "reviewer": "Qoder 内容审查（用户授权发布）",
+    "notes": "用户 2026-11-24 确认接入公开奇闻包。核对哈尔滨日报与中华网转载记录，只借用“原价—多层补贴—到手价”的话术结构；赵婶、烤薯、木牌和全部数字均为原创，未使用原视频、摊主肖像、品牌或原口号。两项奖励均为零，不发生真实交易；窗口至 2026-12-20。",
+    "checks": {
+      "structure": true,
+      "source": true,
+      "content": true,
+      "rights": true,
+      "economy": true
+    }
+  },
+  "reviewedAt": "2026-11-24T11:55:39.389Z",
+  "sha256": "c14548caf857850f467d6c733a55049efa9edab08531c6000bfe3b3c9cae82c3"
+}

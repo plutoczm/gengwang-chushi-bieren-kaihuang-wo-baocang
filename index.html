@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#142b36" />
+    <title>梗王出世：别人开荒我爆仓</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="masthead">
+        <div class="masthead-location">
+          <h1>梗王出世<span>别人开荒我爆仓</span></h1>
+          <nav id="market-guide" class="market-guide" aria-label="集市街区" hidden>
+            <button type="button" data-market-direction="-1" disabled aria-label="上一条街"><span aria-hidden="true">‹</span></button>
+            <span id="market-street" aria-live="polite"></span>
+            <button type="button" data-market-direction="1" aria-label="下一条街"><span aria-hidden="true">›</span></button>
+          </nav>
+        </div>
+        <div class="world-hud" id="world-hud" hidden>
+          <div class="wallet"><span class="spirit-stone" aria-hidden="true"></span><strong id="balance">0</strong><span>下品灵石</span><span id="wallet-delta" class="wallet-delta" aria-hidden="true" hidden></span></div>
+          <div class="world-status"><span id="village-level"></span><span id="world-clock"></span></div>
+          <div class="hud-controls">
+            <button class="sound-toggle" id="home-shortcut" type="button" data-panel="house" data-walk aria-haspopup="dialog" hidden>回主屋</button>
+            <button class="sound-toggle" id="shop-toggle" type="button" data-panel="shop" aria-haspopup="dialog">商城</button>
+          </div>
+        </div>
+      </header>
+      <section class="map" aria-label="吴家村">
+        <div class="loading-screen" id="loading-screen" role="status">
+          <img src="./assets/game/story/story-arrival.webp" alt="" fetchpriority="high" />
+          <span>正在载入吴家村…</span>
+        </div>
+        <div class="game-view" id="game-view" tabindex="-1" inert role="region" aria-label="吴家村地图"></div>
+        <div class="map-markers" id="map-markers" hidden></div>
+        <button class="interact" id="interact" type="button" aria-keyshortcuts="E" hidden><kbd aria-hidden="true">E</kbd><span id="interact-label"></span></button>
+        <section class="opening" id="opening" aria-labelledby="opening-title" hidden>
+          <div class="opening-card" aria-live="polite">
+            <h2 id="opening-title">夜访</h2>
+            <p id="opening-description"></p>
+            <blockquote id="opening-line"></blockquote>
+            <div class="opening-actions">
+              <button class="primary" id="enter-village" type="button">继续</button>
+              <button class="secondary" id="skip-opening" type="button">跳过开场</button>
+            </div>
+          </div>
+        </section>
+      </section>
+      <footer class="game-footer" id="game-footer" hidden>
+        <div class="field-controls">
+          <button class="area-action" id="settings-toggle" type="button" data-panel="settings" aria-haspopup="dialog">设置</button>
+          <span class="visually-hidden" id="area-status"></span>
+          <div class="field-actions">
+            <button class="area-action" id="area-action" type="button" data-panel="farm">农场总览</button>
+            <button class="mount-status" id="mount-status" type="button" data-dismount hidden><span id="current-mount"></span><span>下坐骑</span></button>
+            <button class="area-action" id="map-toggle" type="button" aria-haspopup="dialog" aria-keyshortcuts="M Shift+M">大地图 <kbd>M</kbd></button>
+          </div>
+          <span id="approach-status" class="visually-hidden" role="status"></span>
+        </div>
+      </footer>
+      <p class="field-feedback" id="field-feedback" role="status" hidden></p>
+      <section class="first-guide" id="first-guide" aria-labelledby="guide-title" hidden>
+        <h2 id="guide-title">初到吴家村</h2>
+        <p>点地面或用 <kbd>WASD</kbd> 走动，走近后按 <kbd>E</kbd> 互动。用 <kbd>M</kbd> 打开全屏地图，或左右拖动画面前往附近区域。调查手记在主屋。</p>
+        <button class="primary" id="guide-dismiss" type="button">开始探索</button>
+      </section>
+      <p class="save-warning" id="save-warning" role="status" hidden></p>
+    </main>
+    <dialog class="map-dialog" id="world-map" aria-labelledby="map-title">
+      <header>
+        <h2 id="map-title">吴家村大地图</h2>
+        <button class="atlas-close" id="map-close" type="button" aria-label="关闭地图" autofocus>关闭 <kbd>Esc</kbd></button>
+      </header>
+      <div class="atlas-layout">
+        <div class="atlas-chart">
+          <img class="atlas-art" id="atlas-art" width="1440" height="810" decoding="async" alt="吴家村总览，西北是牧场、西南是田地、东南是集市街、东北是工坊。">
+          <svg class="atlas-routes" id="atlas-routes" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <div class="atlas-locations" id="atlas-locations"></div>
+        </div>
+        <div class="atlas-sidebar">
+          <p id="atlas-origin"></p>
+          <div id="atlas-destination" class="atlas-destination" aria-live="polite"></div>
+          <button id="teleport" class="primary" type="button" disabled hidden>前往</button>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="travel-dialog" id="travel-dialog" closedby="none" aria-labelledby="travel-title">
+      <div class="travel-landscape" aria-hidden="true"></div>
+      <div class="travel-report">
+        <p id="travel-origin"></p>
+        <h2 id="travel-title">赶路中</h2>
+        <p id="travel-time"></p>
+        <progress id="travel-progress" value="0" max="1" aria-label="传送进度"></progress>
+      </div>
+    </dialog>
+    <dialog class="paper-dialog" id="panel" aria-labelledby="panel-title">
+      <header><h2 id="panel-title"></h2><form method="dialog"><button type="submit" class="close-button" aria-label="关闭面板" autofocus>×</button></form></header>
+      <div id="panel-body" class="panel-body"></div>
+      <div id="settings-controls" class="panel-body" hidden>
+        <div class="setting-row">
+          <div><strong id="sound-label">音效</strong><small>脚步、环境音和操作反馈</small></div>
+          <button id="sound-toggle" type="button" aria-labelledby="sound-label" aria-pressed="true"><span aria-hidden="true">开启</span></button>
+        </div>
+        <div class="setting-row">
+          <div><strong id="motion-label">减少动态效果</strong><small id="motion-hint">简化镜头移动和场景特效</small></div>
+          <button id="motion-toggle" type="button" aria-labelledby="motion-label" aria-describedby="motion-hint" aria-pressed="false"><span aria-hidden="true">关闭</span></button>
+        </div>
+        <div class="setting-row">
+          <div><label for="farm-season"><strong>农田四季</strong></label><small id="farm-season-hint">只改变景色，作物照常生长</small></div>
+          <select id="farm-season" aria-describedby="farm-season-hint"></select>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="paper-dialog" id="save-conflict" aria-labelledby="save-conflict-title" aria-describedby="save-conflict-description">
+      <header><h2 id="save-conflict-title">村庄存档已更新</h2></header>
+      <div class="panel-body">
+        <p id="save-conflict-description">另一标签页保存了新进度。重新载入后，可以从那里的进度继续。</p>
+        <button class="primary" id="reload-save" type="button" autofocus>重新载入存档</button>
+      </div>
+    </dialog>
+    <dialog class="paper-dialog" id="restart-dialog" aria-labelledby="restart-title" aria-describedby="restart-description">
+      <header><h2 id="restart-title">重新开始</h2></header>
+      <div class="panel-body">
+        <p id="restart-description">当前浏览器的村庄进度会被清空。要回到新档吗？</p>
+        <form method="dialog" class="dialog-actions">
+          <button type="submit" value="cancel" autofocus>取消</button>
+          <button type="submit" value="restart" class="danger">确认重开</button>
+        </form>
+      </div>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

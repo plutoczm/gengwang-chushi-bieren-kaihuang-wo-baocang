@@ -1,0 +1,6 @@
+{
+  "scope": "production",
+  "reviewer": "Qoder 内容审查（用户授权发布）",
+  "notes": "用户 2026-11-24 确认接入公开奇闻包。核对海报新闻与新浪来源记录，仅借用大号日用品反差；吴伯、空喷壶、水勺和两条分支均为原创，未使用原视频、截图、配乐或口号。两项奖励均为零，不改照料、等级、库存或主线；窗口至 2026-12-06。",
+  "checks": { "structure": true, "source": true, "content": true, "rights": true, "economy": true }
+}

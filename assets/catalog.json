@@ -1,0 +1,2790 @@
+{
+  "schema": 1,
+  "scope": [
+    "assets",
+    "public"
+  ],
+  "release": {
+    "default": [
+      "assets/game",
+      "public"
+    ],
+    "memePreview": [
+      "assets/processed/memes/runtime"
+    ],
+    "protected": [
+      "assets/source",
+      "assets/processed/memes/studies",
+      "assets/prototype",
+      "assets/archive",
+      "assets/rejected"
+    ]
+  },
+  "files": [
+    {
+      "path": "assets/archive/duplicates/jiangbanya-reference-cutout.webp",
+      "zone": "archive-duplicate",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "other",
+      "bytes": 35954,
+      "sha256": "de58fde9d8ad3126af2c3862fa985f474f40fd72d0537d442382c588b9dba292"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/codex-art/build-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 483072,
+      "sha256": "232556e325d68a10a870c6e51f3ef32cc8ea9d4cfe723a5d6c158b9a7e5dfed9"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/codex-art/farm-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 463240,
+      "sha256": "4e7a9616b2848fb2bee2a24a138b7891935ba19735cac205d70c6590aa2a196b"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/codex-art/gamble-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 488838,
+      "sha256": "79729f7f1648153fa61aac2ddf53364d5ead3d98ff556d53de566e6cdba4077b"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/codex-art/gamble-low-bloom-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 391204,
+      "sha256": "743b3ea0222ec5d0158c634de21e8da0fceb7a42e719e2a6fe5d6ae7a9bd5a5f"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/codex-art/market-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 556710,
+      "sha256": "d706f31bc566ffc8fa10d16ed69acbf6a8cd1f47285c8feaf2d8488d86e3adf8"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/codex-art/market-low-bloom-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 436024,
+      "sha256": "19b975beeb010557265699ebbf511fcb482b98bd859ba7eb8ba78c8573f0059e"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/codex-art/ranch-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 460282,
+      "sha256": "f7db2852c4f5510693e56853caa534ca71a64724fc365c5e84ec637c838abf5f"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/codex-art/shop-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 487124,
+      "sha256": "a8f33d412bb76ff4bfefe50bbc373c6f22a776027d1184f051a3b4b15b8e86b4"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/codex-art/shop-low-bloom-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 393688,
+      "sha256": "db8a7b342e4607fdd7146e7a9f34f8228d3024eb35df91470aae842a0d9532f9"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/player-riding.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 91858,
+      "sha256": "ad522de6e40f49a9d55a274e273ea4f07d2d63beaf78b1a4f80e01acaade4bb4"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/player-standing.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 69520,
+      "sha256": "bef8b414c2414844139df837d28d5bf6735382aa5de753a6e8c3141e099b3078"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/shared-house-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 29718,
+      "sha256": "0bbc6bef535f06b445f826638398d448e7b8b64e0c114c3110db4d35028eafd4"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/shared-house-night.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 14392,
+      "sha256": "293d3e39ae4cc98377eb6794fb7fc5877b3ac342875da4474a41b0f5c236d538"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/village-farm-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 202264,
+      "sha256": "79c574e2b52607fca730715167a984bce4c381cb143ec14f0628fe1d27bd87e3"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/village-farm-night.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 74556,
+      "sha256": "ca576be354bc42aba986d2bd9ec4a4651a8c95332804db5455c6cc8b86aa9e8e"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/village-market-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 310210,
+      "sha256": "5dc06e8f429507573a55c7759f46bfa9fb79cac4fdf9f16070e38b48a5b90d3a"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/village-market-night.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 116362,
+      "sha256": "15643d92cca73a3c70294dc411e20eaf8f419712b434ea8232b5497bc19d88b5"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/village-market-tea-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 310650,
+      "sha256": "2272627934a30df3c0411d2f79ed8f35a6d71b9e7ae497db5c6e9879eeec1037"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/village-market-tea-night.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 120350,
+      "sha256": "dbf6e0399764b118c68de6929b1172cf0bea8d489a8166f04920d8b79e3bc782"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/village-ranch-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 323240,
+      "sha256": "df4e0fe83a0b50f4e6446a1fe36e975b0cc1acd8b8ca32b9850b0957b727ed55"
+    },
+    {
+      "path": "assets/archive/legacy-runtime/village-ranch-night.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 120918,
+      "sha256": "2cf22a297c2bdd11016f66e215bbd0fcdab9c527cb36e9a881838bde0cb70bdc"
+    },
+    {
+      "path": "assets/archive/market-single-row/market-street-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 458796,
+      "sha256": "f8a7ae6e8e7e6a8c082d87420d76832f25894c713879ba24288864da15eaeebd"
+    },
+    {
+      "path": "assets/archive/market-single-row/market-street-night.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 322646,
+      "sha256": "ccac675aa5e6544a11967755d5a0f5520d18103af507456cb0b5860dd6be8d22"
+    },
+    {
+      "path": "assets/archive/village-before-renewal/build-low-bloom-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 366730,
+      "sha256": "0a17d12b8736de3c8d9fb7a82cc39e207e8c7b61b2e1b504290b930db9c2bf83"
+    },
+    {
+      "path": "assets/archive/village-before-renewal/farm-autumn.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 283896,
+      "sha256": "141ebd3ec8f0ca2980a597c08b98ef70b0374d21bbac9bd5c0b7b5cb8d011058"
+    },
+    {
+      "path": "assets/archive/village-before-renewal/farm-low-bloom-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 386600,
+      "sha256": "db8c9cdbd0d90d6b0476a1d22bc5a8889efb12fc6eee39db8deff1cca152533c"
+    },
+    {
+      "path": "assets/archive/village-before-renewal/farm-spring.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 240416,
+      "sha256": "2857348cab7f22376126084dcdfc9b421ebcfb63c3e0a906a34e20f9be07435f"
+    },
+    {
+      "path": "assets/archive/village-before-renewal/farm-summer.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 294944,
+      "sha256": "062042b1cf7b34d9eb042a5edca1ead88d59381ac3000961e190929e78104cd3"
+    },
+    {
+      "path": "assets/archive/village-before-renewal/farm-winter.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 301336,
+      "sha256": "1d77820c68e63b578c3694ccf70a2ac0cd3d0cebbdc7468dfa469ea60846daa9"
+    },
+    {
+      "path": "assets/archive/village-before-renewal/ranch-low-bloom-day.webp",
+      "zone": "archive",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 366994,
+      "sha256": "94a2d626f411026f91970b76d318ed58f7f728380e8a789a265ade1236b94e31"
+    },
+    {
+      "path": "assets/game/audio/audio-build.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 1875,
+      "sha256": "bf25495c644b3b1c3cacd3ad91d37e9d3470c07d7caa57d0daf9f8bae82651fa"
+    },
+    {
+      "path": "assets/game/audio/audio-day.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 68904,
+      "sha256": "208b1534767285e7e24fd2d3acc3e76078407f24189cc1579b87f1d159042b6d"
+    },
+    {
+      "path": "assets/game/audio/audio-discovery.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 8606,
+      "sha256": "5d35595b14076d95dc252205565ef22f860b2563214d13f6c0262c9ec4cc3886"
+    },
+    {
+      "path": "assets/game/audio/audio-harvest.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 2005,
+      "sha256": "d23b88e9bf0278bbb868f72c2283802a178a84aad5102e5b1145b8effc5e2f44"
+    },
+    {
+      "path": "assets/game/audio/audio-night.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 81390,
+      "sha256": "98a782ba3b31ef7010693e6ee855615a07364984ff9233766a251acfeb84b085"
+    },
+    {
+      "path": "assets/game/audio/audio-panel.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 876,
+      "sha256": "3bc73a0f7b444fb30882e1a6f6b39b8b1d71b87b7a0ebef1a9a285dac81f76b3"
+    },
+    {
+      "path": "assets/game/audio/audio-ready.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 2390,
+      "sha256": "44266b7783478902e1889718f9c25bb859c676255a077c11da0b82e0ce9bb353"
+    },
+    {
+      "path": "assets/game/audio/audio-ride.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 1609,
+      "sha256": "2baf0f2dac25e2be7edb6ca7633225ef5866b17746bf71ffbc160b140e0861cf"
+    },
+    {
+      "path": "assets/game/audio/audio-sale.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 3110,
+      "sha256": "bece23d8319bf202f34d8e784a90371705ca9d83c3440795a67ef055b12d71a7"
+    },
+    {
+      "path": "assets/game/audio/audio-sow.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 1717,
+      "sha256": "26f4d3fca512493f887957b739ad74c7ce44b492d6a4a1f00901f61ac7923711"
+    },
+    {
+      "path": "assets/game/audio/audio-step.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 1081,
+      "sha256": "c483cfd2f5f882ca59340bf1cfba694ed2372ec21c4cdce87b824e367e18468c"
+    },
+    {
+      "path": "assets/game/audio/audio-travel.ogg",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "audio",
+      "bytes": 4542,
+      "sha256": "efc7e07c5aa05efe6a9b5405e4fd135e613650aac8076e44af695e28a3086c9e"
+    },
+    {
+      "path": "assets/game/backgrounds/farm-autumn-renewal-day.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 470258,
+      "sha256": "4f71f57bc0fb956931e5ca9490eb469c208d4e997e8b0c9ae9d1105f3b74c50f"
+    },
+    {
+      "path": "assets/game/backgrounds/farm-autumn-renewal-night.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 499912,
+      "sha256": "b88e18ed750cc849d67e818d588087fb221f1963b6f82bd2b1064e68baf601e0"
+    },
+    {
+      "path": "assets/game/backgrounds/farm-spring-renewal-day.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 427292,
+      "sha256": "5ce41134ab6b2f7a00ad8ac54c34b3220199183becf3b377492589359dcb4d59"
+    },
+    {
+      "path": "assets/game/backgrounds/farm-spring-renewal-night.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 400032,
+      "sha256": "6e142878fc7c2c1388be9f16dfb06664e8e353f2b378d6cabef8fc5d5995fb54"
+    },
+    {
+      "path": "assets/game/backgrounds/farm-summer-renewal-day.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 470954,
+      "sha256": "4c164cb945d8844dcb36df8915a854520387435b700daaccd96976df1cafabcc"
+    },
+    {
+      "path": "assets/game/backgrounds/farm-summer-renewal-night.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 437186,
+      "sha256": "1298da7a33b772efc99575b3281e329afb0a02a04f3be1bfa8bf1bfed581afb9"
+    },
+    {
+      "path": "assets/game/backgrounds/farm-winter-renewal-day.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 471614,
+      "sha256": "53acf9f5e5537d5ba0f8cca3c731374e59b02d220e1196ebb7bc63f4c29cd00e"
+    },
+    {
+      "path": "assets/game/backgrounds/farm-winter-renewal-night.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 442652,
+      "sha256": "b8cef6d3ea1b1d32aa207be9163deeb9c8ca48a0578b94b2ff4a2af69ae1893b"
+    },
+    {
+      "path": "assets/game/backgrounds/market-street-day-panorama.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 578332,
+      "sha256": "5dba84ce9b9cd57e62ef882fd842d5f6dd7a1d2cff5e8a13d8361ba640481a68"
+    },
+    {
+      "path": "assets/game/backgrounds/market-street-night-panorama.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 528770,
+      "sha256": "d5d76416e07e1589e4c26d269c407d6863d0c4e25dcb929c37b684d478e4f563"
+    },
+    {
+      "path": "assets/game/backgrounds/opening-day.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 412018,
+      "sha256": "082fef251a04316b4b89a902e308e80b4e42b4bc32228dd4f76caf2bd80aef86"
+    },
+    {
+      "path": "assets/game/backgrounds/ranch-renewal-day.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 397514,
+      "sha256": "d886476396e5dc4a3e26e9901162cd321ff3ae6a5aaac2d35d0b8ec3d5ea8127"
+    },
+    {
+      "path": "assets/game/backgrounds/ranch-renewal-night.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 396298,
+      "sha256": "ebc5de50ac0251da5900b0e2b22570bbcdb94cea7154dff2010df359711f5c18"
+    },
+    {
+      "path": "assets/game/backgrounds/workshop-renewal-day.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 328302,
+      "sha256": "8bc2a40f0be0b7066b73b7e93ae876c2265ed9e4dcae22bbf62ca0741579d473"
+    },
+    {
+      "path": "assets/game/backgrounds/workshop-renewal-night.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 339588,
+      "sha256": "0710c6f60fe150d11f8af9500982bc9a3dfca17c2826846668602407dce18e87"
+    },
+    {
+      "path": "assets/game/characters/dealer-cheerful.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 62802,
+      "sha256": "12026187cc33dcdaac8a80fdaf17824e5ad5d1ce346de5e5020bab653a05843d"
+    },
+    {
+      "path": "assets/game/characters/dealer-neutral.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 62328,
+      "sha256": "e8463091714157a30dbe114f4ada08152998e4b56dc1921765a6379850bfd1ca"
+    },
+    {
+      "path": "assets/game/characters/dealer-surprised.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 62464,
+      "sha256": "2f40047820ea0a4fe6093bd6baa2a322e270997b0c6f8c33cacbd7abd92d46a0"
+    },
+    {
+      "path": "assets/game/characters/hero-action-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 68596,
+      "sha256": "99789edc6a03d01519c8467c0bf1e8ae866747dfb117812d8ce80f7856e57fe9"
+    },
+    {
+      "path": "assets/game/characters/hero-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 122972,
+      "sha256": "ff324e963aca9a9c323349861f0bb8c832999b565d1cade78e04ba7e8e66afd5"
+    },
+    {
+      "path": "assets/game/characters/hero-walk-v2-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 124020,
+      "sha256": "e265b7211e6e44e7b25d4c8fc7b00581f6e26e16d81b601c1da1d310f1c2afa0"
+    },
+    {
+      "path": "assets/game/characters/npc-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 98090,
+      "sha256": "2065d8304454dbadc5c24448a8d9b920b4d7a310d1170597a76b076180ab4c19"
+    },
+    {
+      "path": "assets/game/characters/npc-motion-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 101418,
+      "sha256": "3c673eba0f14a53cb84da21ae526360230ffb745fe4f3d53809ce810d91d40fd"
+    },
+    {
+      "path": "assets/game/fonts/ma-shan-zheng.woff2",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "font",
+      "bytes": 46928,
+      "sha256": "4879f780b222f43fba695ee64e1c61a958ecf576646849da5a64f8cc3f5ad7ad"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-cat-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 37458,
+      "sha256": "7edf2446a1b1ec460a0e5834c3219672d8e68870591c4c6f72fdaf4063bfe80b"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-cat.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 13154,
+      "sha256": "e7f9092faf2dce191daa16993d71a9782f0da78ec897afcbf9085b05b8521d5f"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-cow-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 34676,
+      "sha256": "2757eb643aa958f0962f8b661de364fc76523054125a6d077982f58b9ccf2e4a"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-cow.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 12860,
+      "sha256": "24cd5783a60f62bac6655cdd5d603385e67f151edf54b1fe09a73731e69b4503"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-dog-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 32946,
+      "sha256": "ddacb86f80faa8f54ac5f919d923a89c671300d6dab7b9bcb6642148a39925ca"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-dog.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 11610,
+      "sha256": "289c3a1291c2e81837d0800e338dcc6d8c14dd287724771d5be3e768be7f73b5"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-duck-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 31718,
+      "sha256": "ea9d384a32babfcd924bbf86e246fe619ede91ea8e0eada323d9e1f7eecbb91e"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-duck.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 11496,
+      "sha256": "9d27a1400c98bc4ea64bb08791c56ed65b4949e6520656f7f1e5de4181555930"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-penguin-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 42624,
+      "sha256": "462da1a15c6150a3555a2e276a1d176a3897b322aa30e0d30e28f76d149e226f"
+    },
+    {
+      "path": "assets/game/memes/creatures/meme-penguin.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 14746,
+      "sha256": "2dfb6da80ca7e72a72ece4406ba66b21c2aa99515cb499c6a075450c715650ca"
+    },
+    {
+      "path": "assets/game/memes/opening/kungfu-leap.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 19940,
+      "sha256": "412411b2e08d7aaf9e4b3888098b1c0bbdb52d3d9661fd7269c7e0c347bf6ff4"
+    },
+    {
+      "path": "assets/game/memes/opening/kungfu-sequence.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 89178,
+      "sha256": "8407f17e8d71265e73eec458a46cb7f6cd28874a3720113a55c82d5ddbd620cc"
+    },
+    {
+      "path": "assets/game/memes/opening/kungfu.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 19420,
+      "sha256": "06378844b499383cf52b26581dca494cd4846684298bfcc853bcedefb9e073ed"
+    },
+    {
+      "path": "assets/game/memes/opening/possum-lookaround.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 45234,
+      "sha256": "60517e84b683c0e8f177de8e3fe734820c4e64747b3640bfb1cd48b23dc5f633"
+    },
+    {
+      "path": "assets/game/memes/opening/possum.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 28602,
+      "sha256": "46a259313cc0797939d0707e4abb91b46e49ee8309f37cea61f6036c3504440a"
+    },
+    {
+      "path": "assets/game/props/farm-effects/earth-puff.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 5404,
+      "sha256": "52d9a41af70a7d03892ea5f8f595d08f5fdc08d5a972cc0c4278776222374dbc"
+    },
+    {
+      "path": "assets/game/props/farm-effects/harvest-glint.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 7104,
+      "sha256": "3039ce5b8df61b341b4c6cc10ffb336e1a731c636e8e901877fa6f4bc1913e4c"
+    },
+    {
+      "path": "assets/game/props/farm-effects/sow-seeds.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 5462,
+      "sha256": "498df381088720291a4660c1debe3aba284c4691b512ceed1e29eb56ad8a88ed"
+    },
+    {
+      "path": "assets/game/props/farm-effects/water-splash.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 6666,
+      "sha256": "d2485bb2d428d0d439530b68b84ea76c7e22abe107cbcbabb99d3d7565c37653"
+    },
+    {
+      "path": "assets/game/props/farm-prop-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 113904,
+      "sha256": "45c70d4e8409b6ae022c8bb35fe5cb9ffe270aa30b4e08748c3fecdb0cc71df5"
+    },
+    {
+      "path": "assets/game/props/interface/copper-watering-can.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 7960,
+      "sha256": "cf8090d3e41e8557c9f993a1221d18f090358725243c018a17b69490255989e3"
+    },
+    {
+      "path": "assets/game/props/interface/fertilizer-crock.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 8248,
+      "sha256": "575333f27ccb6a986dd70c25167a8b4c03c7dec4eaf7444797548fea86b39351"
+    },
+    {
+      "path": "assets/game/props/interface/growth-accelerator.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 8870,
+      "sha256": "bb35095c349b1b7935d8004728645a17aa26ad176185291b2315430888e06037"
+    },
+    {
+      "path": "assets/game/props/interface/leaf-beetle.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 5558,
+      "sha256": "40c65ff69e653472c463583da3f96bb761a24ecf5e9a77019b7b69863e19fe7f"
+    },
+    {
+      "path": "assets/game/props/interface/pulled-weeds.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 9522,
+      "sha256": "54cb40c20bde76144aeeb431caa3a0d62b61782491703251308d219de65653b1"
+    },
+    {
+      "path": "assets/game/props/interface/teahouse-blueprint.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 10154,
+      "sha256": "9572241baa1bc1b684628fb0a1acc039672892fba4e4a8c7c099db07c007f9e2"
+    },
+    {
+      "path": "assets/game/props/relic.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 47462,
+      "sha256": "231958ae41c07fb94c2767fd15bbbb3c59aac4a0584898836923be921b484119"
+    },
+    {
+      "path": "assets/game/props/rumors/candied-skewer.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 8996,
+      "sha256": "370116b56cba80473bef08117abae0d12e9e1457f860c53a378d5597d1bca4fc"
+    },
+    {
+      "path": "assets/game/props/rumors/chalk-ring.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 11202,
+      "sha256": "27ad874726ee52a9efe71351519da3732a6d995942bda53a1fc5389719b70f8e"
+    },
+    {
+      "path": "assets/game/props/rumors/crisp-pastry.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 15722,
+      "sha256": "753817ab63287a5fcdba758baa47328114ec330feffaa6ab0d6b79b0f4050b85"
+    },
+    {
+      "path": "assets/game/props/rumors/dog-bell.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 9116,
+      "sha256": "898f4828c82555a0357bedd4089453fb848ac6218192a0830326ad4630528cfb"
+    },
+    {
+      "path": "assets/game/props/rumors/frozen-rose.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 18996,
+      "sha256": "37ffa457e690154a7e8fa0c8bbe7cc082c4183390550587dedf47df4f2a01fb8"
+    },
+    {
+      "path": "assets/game/props/rumors/noodle-bowl.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 18508,
+      "sha256": "c5f2a6abc441f8b4a4f0bb82adc2ac6ae02457d7d2b7ecc2188ec1b12e5d6fa2"
+    },
+    {
+      "path": "assets/game/props/sect-gate.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 36034,
+      "sha256": "4e7e56d52606d9b9fba7f126d6c299764244c57866270d808f4fea973211b6c7"
+    },
+    {
+      "path": "assets/game/props/seed-delivery-bag.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 12146,
+      "sha256": "cc573738d4674b8a832205d1b51fc82df7130c38893bdc00aab24c217d45e3d7"
+    },
+    {
+      "path": "assets/game/props/tea-build-frames.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 222132,
+      "sha256": "e9c9dcc8c8f0f0ae192509e021897426676e15aacea28cb3488e3850f8cc2c97"
+    },
+    {
+      "path": "assets/game/story/story-arrival.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 249362,
+      "sha256": "eb859953f7565b58bd90620bf735ba9b182388b7110a1708909be766d5b7bca5"
+    },
+    {
+      "path": "assets/game/story/story-breakthrough.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 161724,
+      "sha256": "cccefb6f1fcb2b5f0d0575a455614a594af9fddc06b20db3771fd60a9c798a07"
+    },
+    {
+      "path": "assets/game/story/story-enemy.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 129628,
+      "sha256": "523e0b5af63ecc2bb1e3582692ceb902e81c2eaa44b5490551b69d3356c6715e"
+    },
+    {
+      "path": "assets/game/story/story-memory.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 187494,
+      "sha256": "b2b527251b315d58a8a8a7ef7acd09792fb1ec18a0bbdc671438ff483cd4fa8e"
+    },
+    {
+      "path": "assets/game/story/story-pact-listen.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 129476,
+      "sha256": "0e15a08f9125424a0c1b8c3fd38dd9f09a2d902ca17e012c27b15e2bca1eef78"
+    },
+    {
+      "path": "assets/game/story/story-pact-ring.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 141184,
+      "sha256": "af5b9bd873b39892d9abff330cda9fc41a7d0b9430f55f55f905f37d4a240adf"
+    },
+    {
+      "path": "assets/game/story/story-rebuilt.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 303222,
+      "sha256": "90471dccb8a2956b9fd61c6fef0125ba43504854fc1c96e4bdf0ad6128712bfe"
+    },
+    {
+      "path": "assets/game/story/story-reckoning.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 220854,
+      "sha256": "b5d831a54d0d0ebeecc09d710169e3286eebcb7690263ee19db6d6d9faff9c49"
+    },
+    {
+      "path": "assets/game/story/story-sect-foundation.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 150796,
+      "sha256": "3376509dea342385f0c9118c2c8a64b41604c0f151c0df134347d5d4795410c4"
+    },
+    {
+      "path": "assets/game/story/story-sect-latch.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 132920,
+      "sha256": "ae75c9475910e1d01d44a83cb2783acad759acafd299833d509942a7d57996bf"
+    },
+    {
+      "path": "assets/game/story/story-shen-regroup.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 164026,
+      "sha256": "748d25efab6eec4864a6108d5cb6ba41cd9c4402641f51d6e26ba475cd8f459d"
+    },
+    {
+      "path": "assets/game/story/story-spirit-trail.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 207278,
+      "sha256": "93933c235e265fdc04a75795c2b590fa5ed6979bbdd100d83fa4ea823b161c39"
+    },
+    {
+      "path": "assets/game/story/story-stone-clue.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 159632,
+      "sha256": "74388f12bf844e2449d4fb8a32ac0f3974e18738b9426ffbebc5a32fa9691ba7"
+    },
+    {
+      "path": "assets/game/story/story-tea-clue.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 153496,
+      "sha256": "8e034c606f6fad31090640b14fd8c3f02f1ede37f1a538d00f1995c27f04eac7"
+    },
+    {
+      "path": "assets/game/story/story-window.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 78226,
+      "sha256": "b3f5e5467b4f84012de2b92566dfb09ec22509a329ccc2fa1a9da17c9ab9da19"
+    },
+    {
+      "path": "assets/game/ui/atlas/build-preview.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 27538,
+      "sha256": "01868b528ef3f9206325c5d4495abdefda5bcdd51c126ced8603ccad45395777"
+    },
+    {
+      "path": "assets/game/ui/atlas/farm-preview.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 31842,
+      "sha256": "3ac75e745f041e825b73ac4370ce227a6a85b1a72eea9e97a0b71bf19e8d9e49"
+    },
+    {
+      "path": "assets/game/ui/atlas/market-preview.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 31488,
+      "sha256": "de3e1466e1f1c2f23d1931c4c72428789d1d91a69df10773cd171bdd653dc212"
+    },
+    {
+      "path": "assets/game/ui/atlas/ranch-preview.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 31076,
+      "sha256": "6a23d2a36ee3693598d94e279cac7eecfe715d4cdfebcebdc000817d882b5243"
+    },
+    {
+      "path": "assets/game/ui/atlas/wu-village-atlas.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 551236,
+      "sha256": "592bf41a072b6d095ec2db9b2f43b8aef24a57c2c4503e2ceb9bff3ce1fcdabd"
+    },
+    {
+      "path": "assets/game/ui/encounter/battle-counter.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 8914,
+      "sha256": "0ffb5dc140842e05cdaaa80d1b02554f963341705676124c51068ccffb0d6de3"
+    },
+    {
+      "path": "assets/game/ui/encounter/battle-demon.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 6524,
+      "sha256": "bcbc36df51a6663954704e3eb6168b6c815c76981790f2a6627c0022627c1797"
+    },
+    {
+      "path": "assets/game/ui/encounter/battle-strike.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 9308,
+      "sha256": "3e5d614604d51eb0fa9bc8fff5d3f13762bf9041bd7bb9f2ad0a9bffbd2f9080"
+    },
+    {
+      "path": "assets/game/ui/encounter/battle-ward.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 7842,
+      "sha256": "96679853f358c08db04b03e6fe05d7449a3a9e5ad151d69db92aad8a30bc4f69"
+    },
+    {
+      "path": "assets/game/ui/encounter/market-stall-night.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 88288,
+      "sha256": "d6badfda382d319fe31962cb65a682141f5250e0a3609282a037d097d3fe9d05"
+    },
+    {
+      "path": "assets/game/ui/encounter/shen-arena.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 105962,
+      "sha256": "46e3aede3de70211a682432cff7f36dcd5bcb6e7d447985e5fce67e75bed09a9"
+    },
+    {
+      "path": "assets/game/ui/encounter/shen-stance.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 39452,
+      "sha256": "8779f4ef959780f899e449da60af11647f9cfc47dfaf5c99001377fef3bfe916"
+    },
+    {
+      "path": "assets/game/ui/encounter/spirit-greet.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 8292,
+      "sha256": "3537150580419cdafd5859b5f1fe9c1153ae405e57fd97d35f9fac2348f73102"
+    },
+    {
+      "path": "assets/game/ui/encounter/spirit-mount.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 5284,
+      "sha256": "75ec7987ed4383f70be31ef791c8bd3dc649195f53af37f01bc015b26a2d6cb9"
+    },
+    {
+      "path": "assets/game/ui/encounter/spirit-party.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 4626,
+      "sha256": "ee680e7f9610cb92866b5d880a1b7229332d66105ff3e9e5c7b493612148cd39"
+    },
+    {
+      "path": "assets/game/ui/market-stall-vignette.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 101122,
+      "sha256": "b04c1e36245f893fbdc9ef7542b428e217bf1b3380912daa0dd7c8c0120c3530"
+    },
+    {
+      "path": "assets/game/ui/ui-frame-amber.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 13448,
+      "sha256": "1b58417744dd671c9a9d3e2cd351b534ce16398084eaecf0abb97c98d461ce5a"
+    },
+    {
+      "path": "assets/game/ui/ui-frame-leaf.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 13062,
+      "sha256": "bec8d3d12fb6b504982f235e1469d19d182dc26cf97d02db4ce72fcffdf0456e"
+    },
+    {
+      "path": "assets/game/ui/ui-frame-plum.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 12742,
+      "sha256": "6184e57248199a3c1e2673038fa1838d95635f9d9b1de9576a4c6f8c9faa9e45"
+    },
+    {
+      "path": "assets/game/ui/ui-frame-teal.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 11272,
+      "sha256": "6d1d810fb3bb7eb2438c53137767b204e6371ecc411d8f377d418b63397090c6"
+    },
+    {
+      "path": "assets/game/ui/vignettes/build-bamboo-fence.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 70226,
+      "sha256": "666f1f5966b422a0c675b6b6beea424826eb02ecbe8e6e4f15abafbc10363bea"
+    },
+    {
+      "path": "assets/game/ui/vignettes/build-teahouse.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 88048,
+      "sha256": "42d314b377b6990c76d514ed62ba12d09a7241f58657bbfc5587db9a90a11617"
+    },
+    {
+      "path": "assets/game/ui/vignettes/ranch-gate.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 84362,
+      "sha256": "00fc3c9ca5dc6b9a5069f3ae1940f7e198720c6eb8288f414ac6b39763b965c9"
+    },
+    {
+      "path": "assets/game/ui/vignettes/shop-fruits.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 67768,
+      "sha256": "bca7e30e736c0805b2f63922eb5e1cbf9335e41877a3b6d34a5405dc5635eedd"
+    },
+    {
+      "path": "assets/game/ui/vignettes/shop-goods.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 70944,
+      "sha256": "31d6147783761a258cf33de32edd8386899a032fd4581491195bfee9446524a7"
+    },
+    {
+      "path": "assets/game/ui/vignettes/shop-plans.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 57496,
+      "sha256": "4f7c451c77f724c33d1e4a95eb1d2865adea6a8199f62a4e1971f68300ca76f3"
+    },
+    {
+      "path": "assets/game/ui/vignettes/shop-tools.webp",
+      "zone": "game",
+      "release": "default",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 63112,
+      "sha256": "37fab9b416e2dc837a51a3e2b369deaf3af4026cd9dc05710f78a4c148945b5b"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-01-codex-motions.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1590791,
+      "sha256": "889b44f1905bd58bd8cd20a34d8c3638eed4397d340e8335c4abd26fa628b4bb"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-01-codex-turnaround.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 2447435,
+      "sha256": "ba65295d90121e434cb17c5f5f5fd2ff8e227fd3b7514ab0b33cec23e3a749bb"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-01-possum-direction-study.jpg",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 122024,
+      "sha256": "8a14bec1f02ef12e7066dea54e6b0fda1c85451d7e57d573da2b0ecdc2f964c7"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-01-possum-multiview-chroma.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1905603,
+      "sha256": "0499e996dd916466953c84d1e79dfa797c0ec62fd049e8735589c73b5e9ae570"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-01-possum-multiview-whitebg.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1828768,
+      "sha256": "7d145c3c2a2d254b325b2497ce76a3ec209b133bcfe04b953c5915a5b097fb60"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-02-codex-motions.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1257785,
+      "sha256": "2d29fba271750b952ff27a58eb6db5badb5ec5e14479a582be0bc5f2c0b8fab4"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-02-codex-turnaround.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1914800,
+      "sha256": "eed0f56c6de1f03c49c8b227998c6bf632c4d095f6dcc10d871e377b5519a8e5"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-02-kungfu-multiview-chroma.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1939083,
+      "sha256": "bfd077c461ceba35509cd8f7bc5bce7577631e1b21f9df733e94773cb754a67f"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-02-kungfu-multiview-whitebg.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1352501,
+      "sha256": "612d1d68f3e4d5d6e456febb7f8ebf15907c999e483d15246d8503f5fcf4a8b1"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-02-kungfu-pounce-frames.webp",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 53688,
+      "sha256": "889c24592478b5534a2f82b5ce4b8ffd61418f1a2744b7d35a060480825c5395"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-02-sina-frame-index.jpg",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 82463,
+      "sha256": "3fc6196e6e66909711841d9a3b65b957b3fa8b899a3cb7ee2f82f7f3304ddea6"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-02-sina-paw-motion.gif",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 3507904,
+      "sha256": "97f45b31de590a108cfad2d21e00c526795195289c99466839089825e4b2010c"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-02-sina-paw-reference.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 326513,
+      "sha256": "4a662a2f327593a751c975c03c93d9de89086978e8b32ef068cde77441c60a5c"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-03-codex-motions.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 897459,
+      "sha256": "86fa01a18cd7ece29030374870fc6af04ceb867c7f28b34c1bf6666fe325b7d3"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-03-codex-turnaround.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1842225,
+      "sha256": "6a16396f7fd88ba982b15fde4ee51ebf093c356af8641683fe123d875590ccbe"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-03-jiangbanya-cutout.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 221230,
+      "sha256": "ac3193344b1fa7058100ccf9b94d0b622419a09d15ab02a7cd7f8c77570a7406"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-04-codex-motions.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1213358,
+      "sha256": "7a054e387200f1bb3078a8274eb476e5690ccbe3e1fbe6f1c3ff72b7bc737a96"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-04-codex-turnaround.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1570940,
+      "sha256": "49eeb15db45e2b7f9ec8b8bac4503f0c93ed01294ad135f3fbb5070f9d6e1a3a"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-04-daodun-cutout.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 88004,
+      "sha256": "a232ba00675f61a389eb669facf90ac2e7da0e2bc587a79fe48c52071bd3dd92"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-04-daodun-direction-study.jpg",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 86392,
+      "sha256": "f8c52f132fdeb4325773ed5aa7befa8b64fc4bc5924d7473b3d3d03a75d02830"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-05-bbji-ears-reference.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 487232,
+      "sha256": "2e9eb1abd6a9dd968c29d971f21e3d538b2c1b317ef3128a73d4a9553d589438"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-05-cat-variant-study.jpg",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 149306,
+      "sha256": "53f33363d3b30b58b7b97d212387b86f0af2d167e7a75b8fba01d4fc7f776a28"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-05-codex-motions.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 1731997,
+      "sha256": "59ed7a5e303ed8e6ec537c6a3460506796d8284468fc1b218eac4348a6525510"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-05-codex-turnaround.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 2235532,
+      "sha256": "bfe9177fcf4ce6bb7cee354012cc86cdd4a8889e0de1babc271ffe965e2a7b2e"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-05-miaocuijiao-cat-cutout.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 447281,
+      "sha256": "4b8aa08971cdbd386fbd47578905e53f3260d9418c226626f7dd02d5a792721e"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-05-miaocuijiao-cone-cutout.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 141985,
+      "sha256": "ecdde5d43d3e155b8cdad8e52935d70c94f39788018ef846555bd59a20bd8312"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-06-caodiniu-cutout.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 283215,
+      "sha256": "73a8684e6f9485716cda45ff720fde29e000521736f0f17c3eef9c3ac1b9d26a"
+    },
+    {
+      "path": "assets/processed/memes/studies/mem-07-gugugaga-cutout.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 618360,
+      "sha256": "649bbb5fd53a613a5d8fc2dda77ca54062693b529afd0cf1577b7f49d7f534cf"
+    },
+    {
+      "path": "assets/processed/memes/studies/spirit-sheets-preview.png",
+      "zone": "processed-studies",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "study",
+      "bytes": 235590,
+      "sha256": "6e9f5209ea438a18d82d54bccebabf6bfebf923f4feb6adaf0b16b5b4201a5dd"
+    },
+    {
+      "path": "assets/prototype/legacy-memes/daodun-original-cutout.png",
+      "zone": "prototype",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "character",
+      "bytes": 444815,
+      "sha256": "3dfd77c39b8cb28bf9c42609c24656e0f6737c183469f65feb43bf4d5c16652a"
+    },
+    {
+      "path": "assets/prototype/legacy-memes/jiangbanya-original-cutout.png",
+      "zone": "prototype",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "character",
+      "bytes": 118063,
+      "sha256": "2c67c7901b7da591aeb5f684b888134c7e6a29a0ed30f5d85de24ec2d5cbe23c"
+    },
+    {
+      "path": "assets/prototype/legacy-memes/miaocuijiao-corn-ears.webp",
+      "zone": "prototype",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "character",
+      "bytes": 36502,
+      "sha256": "e96ca02d44f4385c00ead48a1c5d1e6bbaa56579dc27bd03cf5122c9cb57ec84"
+    },
+    {
+      "path": "assets/prototype/legacy-memes/miaocuijiao-original-cutout.png",
+      "zone": "prototype",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "character",
+      "bytes": 221815,
+      "sha256": "3ddc06dd8d0cb3af79ee64c65f81990c191baea4554c86d672eb49509f6b54dc"
+    },
+    {
+      "path": "assets/prototype/legacy-memes/opening-kungfu-cat.webp",
+      "zone": "prototype",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "background",
+      "bytes": 282872,
+      "sha256": "dbbcbad3483d257259b1b49fe65f54fc9d29be316f9acaa4b32c554a172d825b"
+    },
+    {
+      "path": "assets/prototype/legacy-memes/opening-possum.webp",
+      "zone": "prototype",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "background",
+      "bytes": 210352,
+      "sha256": "e1e88ad3ff8b475ac5adb55df24b91397a52b24d3389318543c85454d99df384"
+    },
+    {
+      "path": "assets/rejected/codex-reference-motions-v2/caodiniu-reference-motions-v2_1795501875630_5d9b1d0f.png",
+      "zone": "rejected",
+      "release": "never",
+      "status": "rejected",
+      "category": "character",
+      "bytes": 1414433,
+      "sha256": "81fccf5a1025c5075274646080999aaff481b344e267a8d3bf57f07cc2eb2e98"
+    },
+    {
+      "path": "assets/rejected/codex-reference-motions-v2/daodun-reference-motions-v2_1795501914295_29878af9.png",
+      "zone": "rejected",
+      "release": "never",
+      "status": "rejected",
+      "category": "character",
+      "bytes": 1334213,
+      "sha256": "73045af89a75255d6d834cac0cb344c1a0716891ea4db4956f972207ead940e9"
+    },
+    {
+      "path": "assets/rejected/codex-reference-motions-v2/gugugaga-reference-motions-v2_1795501892750_6ad256be.png",
+      "zone": "rejected",
+      "release": "never",
+      "status": "rejected",
+      "category": "character",
+      "bytes": 1311900,
+      "sha256": "11d12521802795cc8b70f7543a1f0ac603c5225cfd7f0e2d8eea90dbcbd8ec16"
+    },
+    {
+      "path": "assets/rejected/codex-reference-motions-v2/jiangbanya-doubao-reference-motions-v2_1795501937491_8d9fce02.png",
+      "zone": "rejected",
+      "release": "never",
+      "status": "rejected",
+      "category": "character",
+      "bytes": 2020032,
+      "sha256": "03d57daa17d5cb501b2f1d60afe561d6e10d97bd7998950607d8c96ac4810c13"
+    },
+    {
+      "path": "assets/rejected/codex-reference-motions-v2/miaocuijiao-reference-motions-v2_1795501962651_94fc625c.png",
+      "zone": "rejected",
+      "release": "never",
+      "status": "rejected",
+      "category": "character",
+      "bytes": 1753557,
+      "sha256": "da51cd1c8ad11d982756830b54f565873f658655050cc9a0e46cd3b9d6c9e511"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/battle-counter.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1331518,
+      "sha256": "80f13d6e883ac5260e741e46f7c1af11e2908e1f9125f748857853d4b2bbd11e"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/battle-demon.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 349419,
+      "sha256": "8225115ab2533fbde46e56e8818a979ff6ee21d9e705c74440fd3eb34bfaf648"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/battle-strike.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1256570,
+      "sha256": "667063e91a26d11253f971b6f8111d3c5e761c89a71f9f25e90ef4c34695ebdb"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/battle-ward.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 688971,
+      "sha256": "b7e783628dee1a9e901facb843b736f23fb269ba352e514d56f223e54fa42f72"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/market-stall-night.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2560482,
+      "sha256": "dec6ad90e92dfa88f1c624f9cf0ed9f307e0852861b7632480ebf202118fd06a"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/market-street-night.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3077545,
+      "sha256": "b85150d1a22158fae34a51959ed0269b09feac25fc5b88d1e153cda83da95e86"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/shen-arena.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 2563050,
+      "sha256": "5ec3b96d992c83fb96bb53673e0626315ad278d9f7d447bb3720fa3cb0e0acd1"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/shen-regroup.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 3017343,
+      "sha256": "fbd94b6e7adfdfc8fb682b24a66af1c33951bf320943f216adf339be039263d6"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/shen-stance.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1805020,
+      "sha256": "02037f787dfb6217dfd1d404d7b18bb1f94fe5d91ede5a49a17a45de1668c308"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/spirit-greet.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 796648,
+      "sha256": "bab63626aa84d3fcb025b3a7156171a5b79e94fb1a8a64698bf61483c9cfd6a1"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/spirit-mount.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 437936,
+      "sha256": "8e8279c512e5e39694d1165e2c11ef62587052a099c31496e73d04a78a607a90"
+    },
+    {
+      "path": "assets/source/generated/battle-night-ranch/spirit-party.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 583171,
+      "sha256": "a2a7f48c8838b0b9a3dc6b6443b25f1a7e460c39118e8b90fe44d917a7e5e22f"
+    },
+    {
+      "path": "assets/source/generated/codex-art/build-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2947393,
+      "sha256": "05e6f06b737d336c50762930a15860e3a1afc7d1f46d4f42f572bd37f7393a34"
+    },
+    {
+      "path": "assets/source/generated/codex-art/build-low-bloom-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2762416,
+      "sha256": "5cd0bf73c74bb06dddf0b91188077d447af27cd24db53904b25b42f06ec5cf8c"
+    },
+    {
+      "path": "assets/source/generated/codex-art/dealer-moods.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 1497707,
+      "sha256": "312e38efdd7ef54b37f7ce74870347975cd45cfadaf1783011896d4b15ea2b79"
+    },
+    {
+      "path": "assets/source/generated/codex-art/farm-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2954858,
+      "sha256": "2b846ea3ebaa4f479c57ac9f177f7052f164d845e30f0441104e85044719150b"
+    },
+    {
+      "path": "assets/source/generated/codex-art/farm-gate-edit.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2791428,
+      "sha256": "6ebe4d6f7a7352433fab9a7291e46710d3bca3b0e16e4dcfbbca0e7c0f805ba3"
+    },
+    {
+      "path": "assets/source/generated/codex-art/farm-low-bloom-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2715317,
+      "sha256": "2ea1fe5ee8c0850631d661a574096c5d4e4248112097729d992bcd91a1f172e4"
+    },
+    {
+      "path": "assets/source/generated/codex-art/farm-props.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 1051205,
+      "sha256": "b7cbd698f843f6df3190f99871ac23a802c752b8da07fe4ae730054e4bb44927"
+    },
+    {
+      "path": "assets/source/generated/codex-art/gamble-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2842758,
+      "sha256": "c5201d15e67cc4e926654ef0e7ab0e9a2d12e2308783b80344fe28a7e2b2b32e"
+    },
+    {
+      "path": "assets/source/generated/codex-art/gamble-low-bloom-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2664567,
+      "sha256": "36df201aa5c154e0d8ea168977630d11be7924a37c730a4c6ace414d049ed1a3"
+    },
+    {
+      "path": "assets/source/generated/codex-art/hero-actions.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 1999993,
+      "sha256": "7d5d22e7cf061542b6dd64e35b3019bb6788f468e873a9f30e54f872b63a60da"
+    },
+    {
+      "path": "assets/source/generated/codex-art/hero-walk-v2.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 1795908,
+      "sha256": "f968236b4dc66cbbed31313210dc17110c39e4bfa66692d2bce795bb692d2d1d"
+    },
+    {
+      "path": "assets/source/generated/codex-art/hero-walk.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 1997036,
+      "sha256": "2e679d8773aeb000a285a2cd9f8960d83f043c9e7ddbea52165644daac59a471"
+    },
+    {
+      "path": "assets/source/generated/codex-art/market-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3177147,
+      "sha256": "ca2b216a39cd681715f6bf9ef30a53b402b559b1895499bcf3e932f0e256db04"
+    },
+    {
+      "path": "assets/source/generated/codex-art/market-low-bloom-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2971288,
+      "sha256": "2db8e243dba2ae1a3282d21b00a724df3cfd4d595e4c275822d325a3c0505b46"
+    },
+    {
+      "path": "assets/source/generated/codex-art/npc-cast.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 1949306,
+      "sha256": "f83d42ac63ef901db6cbb05f00fbfb823d710101f6a7e0f0a9645dca7cc003df"
+    },
+    {
+      "path": "assets/source/generated/codex-art/npc-motion.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "character",
+      "bytes": 1613771,
+      "sha256": "f6b9f3d026d85f99ce3aa193d0b82dd50a473bca4b39b8722c9e27feaa2b1373"
+    },
+    {
+      "path": "assets/source/generated/codex-art/opening-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2662924,
+      "sha256": "991221c5775afe1c8e7e9a4682cae3aef5cccbf82de6b335713aa0f6d7df0d8d"
+    },
+    {
+      "path": "assets/source/generated/codex-art/ranch-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2885640,
+      "sha256": "dc4b654610d8db8d1accad53407288b6c64af572982d5b49dd682df60532fa9e"
+    },
+    {
+      "path": "assets/source/generated/codex-art/ranch-low-bloom-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2743200,
+      "sha256": "e3aba6779e4962fbcb1b1a0ae103709882f0974262b4859bc82cfc6ac4069471"
+    },
+    {
+      "path": "assets/source/generated/codex-art/relic.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 791729,
+      "sha256": "6acf575d22c5e487e97c9a39d8aabb9da500de02545f75b73520bb96d83bfef4"
+    },
+    {
+      "path": "assets/source/generated/codex-art/sect-gate.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 1320188,
+      "sha256": "ca77b848ac9cab23e529ef39f6d2a157eb0db4950ea587a6c1618386e40a48ec"
+    },
+    {
+      "path": "assets/source/generated/codex-art/shop-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2925214,
+      "sha256": "5778c0709af7161f31275fbcf77d1a9802ff530422aa5b7989f5b7dc12e84ee8"
+    },
+    {
+      "path": "assets/source/generated/codex-art/shop-low-bloom-day.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2752442,
+      "sha256": "6c9c7e05263c858be800609d1aabded896b450d4ac029b4ae63a82a6e781d9a3"
+    },
+    {
+      "path": "assets/source/generated/codex-art/story-arrival.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 2722248,
+      "sha256": "89dcfcdf027e6a48df4a572c71e0b7dca7a3f01eac3f869660801421267baa81"
+    },
+    {
+      "path": "assets/source/generated/codex-art/story-breakthrough.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 2355030,
+      "sha256": "1a78b62cc8312c31c635da49fa184831afddbaa054f7b30bbe98fa81429c99ee"
+    },
+    {
+      "path": "assets/source/generated/codex-art/story-enemy.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 2248496,
+      "sha256": "7c9f8c5f32836b61f7346de21e03ed5786821ba9ac4be228ec4a757489d5d527"
+    },
+    {
+      "path": "assets/source/generated/codex-art/story-memory.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 2558019,
+      "sha256": "ce9796de443a2e61e271beae024ea7ea67c3a98248da68b3bfd297bc15200491"
+    },
+    {
+      "path": "assets/source/generated/codex-art/story-rebuilt.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 3125338,
+      "sha256": "2e8cafa76dfa38b28265cfe208531e36debd483df2f879e75a977041ad3ed1fd"
+    },
+    {
+      "path": "assets/source/generated/codex-art/story-reckoning.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 2733169,
+      "sha256": "514780c1f401936ce87849a75fe62d66b073821af6b716023cf5ea99ff96ab9e"
+    },
+    {
+      "path": "assets/source/generated/codex-art/story-window.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "story",
+      "bytes": 1712119,
+      "sha256": "c0bd1357a135609440d1269dc1923af738b847929e95589c7ef738e44b457021"
+    },
+    {
+      "path": "assets/source/generated/codex-art/tea-build.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "prop",
+      "bytes": 1737076,
+      "sha256": "8bd81ef995619f9a9c8e4a5a423cfa7255ebb538bde09cc02329cc6effafc419"
+    },
+    {
+      "path": "assets/source/generated/codex-art/ui-skin.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "ui",
+      "bytes": 1326266,
+      "sha256": "9191ed97a8abe4699621b1247b3b0a4c40ecc6326784764d5773c8829004cccf"
+    },
+    {
+      "path": "assets/source/generated/hot-meme-preview/candied-skewer.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 911789,
+      "sha256": "8abb0ab4c0657380cb7449069952492871fbc6d673c16232b5db147e74fbe4fc"
+    },
+    {
+      "path": "assets/source/generated/hot-meme-preview/chalk-ring.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 564083,
+      "sha256": "54d3405c849aabc5384a84906c87694d2b22826b3e248c6c9617c5e8d5dbf435"
+    },
+    {
+      "path": "assets/source/generated/hot-meme-preview/dog-bell.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1065907,
+      "sha256": "c9ff2961438553a1db00484bf6d480b174ef5bf7a3ada65b1329a9d78cdcaf54"
+    },
+    {
+      "path": "assets/source/generated/hot-meme-wave-2/crisp-pastry.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1518520,
+      "sha256": "24e7a737c380c00b77e24bce5ea2cbc889082a9efcf5c00475c93c5ce27fb216"
+    },
+    {
+      "path": "assets/source/generated/hot-meme-wave-2/frozen-rose.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 894288,
+      "sha256": "74f52173c243d9c339b22cbc90c35a7c44dad9e230605b8662934085736096f6"
+    },
+    {
+      "path": "assets/source/generated/hot-meme-wave-2/noodle-bowl.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 851197,
+      "sha256": "a3e24b2191fdb113edd4ae49481799f8fe6ba38297cb3eb2d3f60c6127903df6"
+    },
+    {
+      "path": "assets/source/generated/market-neighborhoods/market-day-panorama.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3410283,
+      "sha256": "d952481f28f9e4d17df35380b229813cd1c7c0385af605363909c1c286d1f956"
+    },
+    {
+      "path": "assets/source/generated/market-neighborhoods/market-night-panorama.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3220106,
+      "sha256": "1186c05175f6b3da6eb2d5cf34c867fa9945a8f4c3140707aa922f56b8c722c2"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/earth-puff.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 443208,
+      "sha256": "2c5f2e4f6ea62e8f1ae526eb6e99727421a80345c04fd3ac76ba590a9c36f3cc"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/farm-autumn.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3065350,
+      "sha256": "ddbd1ab1cf7e4972422909abfb628de7477f100af435b549db21a388430104f8"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/farm-spring.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2906245,
+      "sha256": "fa6f0f409814e78c378ebda438fe38c6b4b7caecb3b648d8e9da0c8ce00dbbc8"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/farm-summer.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2953736,
+      "sha256": "cab4b342278e3e790eabfee1b9fcf4f9d50aef1bdc208d53e11c3d995353b5eb"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/farm-winter.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3282011,
+      "sha256": "633de57136470605cc9c8bc11a993217ed805c0d5b3b1c8452d1d261354231d0"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/harvest-glint.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 338195,
+      "sha256": "7e0b025db774847c6885b32047ca717ac12dea3b3ff19941b36c032536dea6ad"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/pact-listen.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 2717931,
+      "sha256": "67a9af3b74f50d70a558d4fe2ac761c1a140cd30ed44f2a0f4f6e1f9530d6f36"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/sect-foundation.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 2923691,
+      "sha256": "5af682825cea4277a455a37e5ca33cce75f57f07f354634862b9319c29fac5dd"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/sect-latch.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 2673147,
+      "sha256": "65b2f9977d4258bc9599566559bd9a952cd010feba7737f0a46b5f586d14c978"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/sow-seeds.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 643643,
+      "sha256": "f5e0202b45819b4b14a5970bc68e40ae4293a9e7864beabff48c755c80da04eb"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/spirit-trail.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 3492648,
+      "sha256": "bdb1e8cbce704c1839a6b6dbce03b99acd65fb75062fd8aa8bba1c89ad85df5b"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/stone-clue.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 2934153,
+      "sha256": "96de468288b638bf204cb90e9914c1b40387eda2cc1c7c9e4f08bc64b1283749"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/tea-clue.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 2821208,
+      "sha256": "11bf201e670353c0be089dfcec4f84768054d9b9cd569e60e7c4513bf5ead5cf"
+    },
+    {
+      "path": "assets/source/generated/story-seasons/water-splash.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 450697,
+      "sha256": "14e732487ab92f2d0dc6423e02bcaac54aa92a70574ec25b38d8fa08d3bc6a43"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/build-bamboo-fence.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2523486,
+      "sha256": "3fcbad78f4a2cb8815de6429c06eafb3cae451b4f5d4c2efb548df462875a8f6"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/build-teahouse.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2930257,
+      "sha256": "545762c1dd865450a82c45641c962d9097895f6c499d7044ab5f08be433cfe73"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/copper-watering-can.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1015954,
+      "sha256": "cad514267fd0e79da4573c20bc95ba406416bc47d38a2155ceeccc504367715d"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/fertilizer-crock.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1301861,
+      "sha256": "51ca665ecccf8c9d8eacd284b5d32b09f93f36a53d0824a492e8d0f78546ef31"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/growth-accelerator.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1109826,
+      "sha256": "533dc3b5beed5e0cf5645197106e0a7e99a093076ababb02070dc63f876f9704"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/leaf-beetle.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 811174,
+      "sha256": "5cb53f7dbfbc78ce192407627bcb711b8ee35639c9e616f4e3602fb14ce28813"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/pact-ring.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 3083377,
+      "sha256": "f73ad5f1b018a79a631e881766f8f8220a450f7ddd083d484eb94a6e2d0d5033"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/pulled-weeds.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 964919,
+      "sha256": "1f73239805015d22715fdd159504d9b7ccdcebf80b1304883da638ecaaa5362e"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/ranch-gate.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3006329,
+      "sha256": "44eb4495ba92eaaa53b93c6a24629106e5a3882de366d7a70f11e728376f184b"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/shop-fruits.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2466729,
+      "sha256": "b66128e55f8387cabcf7e0b40fa29bf48e95ef6b6ddcf6732cf6cdebff964358"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/shop-goods.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2614117,
+      "sha256": "c571b70f300b8a30d6f20c04cbfebe116e502568419d2dedee71b1cd7191311f"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/shop-plans.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2299213,
+      "sha256": "7faabee3bbbfd590250c92db1cdcff356254fff2d47c11cf6d64008d5aba7e3f"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/shop-tools.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2479413,
+      "sha256": "a6246c6bc0bacf15fcbe627c38a69a096b6396fd57bd3aec3938ac3f5e06715e"
+    },
+    {
+      "path": "assets/source/generated/village-art-batch/teahouse-blueprint.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1473151,
+      "sha256": "c82add58126e3e1d12e65a5d82101bd226f3878794645ae10f6cb4d7289b82aa"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/atlas.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 3984683,
+      "sha256": "c836ebcfe39547118110c70321651bd07dec4e695335b7c5d5542088fb6ae352"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/farm-autumn-night.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3468251,
+      "sha256": "f3ec9384899aa7d8536b4e443ca4338228f9772b0028be8da78f553d32353aea"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/farm-autumn.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3425301,
+      "sha256": "c1174fc97059ea56996959e22aaa3b0e015990a6174628eac5049e05b3ae220b"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/farm-spring-night.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3148591,
+      "sha256": "bee392825b3986925b10563f008dd5ba092cc9282efc30a75964fbec82aef88e"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/farm-spring.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3315455,
+      "sha256": "99a48aa1bd0d9ed1e62e04292b1a1378afcdb47ee44f551b53dd0be32da6df4d"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/farm-summer-night.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3088314,
+      "sha256": "aaed321ff65ead5489a5f204d35f172431162722a9a57913cf24c0d7bd1e1870"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/farm-summer.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3260370,
+      "sha256": "1d81d2b18cbc2ca1216ba600a1f005adbc5419f67d12ada4cd3b4b8ed483766d"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/farm-winter-night.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3342863,
+      "sha256": "c4d228e8a9b47d8a82b20bea73678b639d7b80003ee492c00b4831f14c7f6eb7"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/farm-winter.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3542151,
+      "sha256": "60e34d083234253147dd3830a386e286953fcde93599dbedc8ed507510829cac"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/ranch-night.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 3048651,
+      "sha256": "a51cfc7dd041c7b46ced504e4e14afe8c352ddfe979dcbb0603c2858ed5e2e7d"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/ranch.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 3091477,
+      "sha256": "80d84d53f0743c3d84bb0764a6e95f0b2d5dbc87fe1cb5506e81cc52381803ed"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/workshop-night.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 2870696,
+      "sha256": "8832c83d0f64d29cc7539c08e251cce3a022d0c50c6ea717312cf437aad938b8"
+    },
+    {
+      "path": "assets/source/generated/village-atlas-renewal/workshop.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 2813280,
+      "sha256": "4d383cdfd8bc7c39040509e6071bff7a747cae55488f5eb81cfc8fc582e8f6cc"
+    },
+    {
+      "path": "assets/source/generated/wu-village-interface/market-stall-vignette.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "background",
+      "bytes": 2610371,
+      "sha256": "89050ef2ea061e82a27877a2e101e116254c4d8404240e808f67c3a5d6a8b349"
+    },
+    {
+      "path": "assets/source/generated/wu-village-interface/seed-delivery-bag.png",
+      "zone": "source-generated",
+      "release": "never",
+      "status": "cleared",
+      "category": "other",
+      "bytes": 1472061,
+      "sha256": "bed517b9565e5278165088ca29b92c5e20192fee7f2083daef46573b082d3cb7"
+    },
+    {
+      "path": "assets/source/memes/mem-01-possum-sixth-tone-inline.png",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 883040,
+      "sha256": "b76712429acd90a358574df3d91e9d36f03a3e05e448ab02066d6c61c04dc3e6"
+    },
+    {
+      "path": "assets/source/memes/mem-01-possum-window-sina.png",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 338476,
+      "sha256": "2326ff5276b369bac48f1eebbcece4ef71630017de8ca446b4fc285e00c4a8ab"
+    },
+    {
+      "path": "assets/source/memes/mem-02-kungfu-cat-sina.mp4",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 1553162,
+      "sha256": "10e2920d899b15873fe3bbe9f02ae8e42a15104801f46d1da1a461a280da93f4"
+    },
+    {
+      "path": "assets/source/memes/mem-03-jiangbanya-chuanwa-screenshot-sina.jpg",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 242275,
+      "sha256": "5f839ecac4e4df256aa507c55fd44233129c0826720eb28c76d094710d72170d"
+    },
+    {
+      "path": "assets/source/memes/mem-03-jiangbanya-doubao-prototype.webp",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 35954,
+      "sha256": "de58fde9d8ad3126af2c3862fa985f474f40fd72d0537d442382c588b9dba292",
+      "duplicateOf": "assets/archive/duplicates/jiangbanya-reference-cutout.webp"
+    },
+    {
+      "path": "assets/source/memes/mem-04-daodun-knife-shield-sina.jpg",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 42542,
+      "sha256": "a81e65418d2794ab0248a3e5bcb4afbdbeb4aca05766288a5f29de147d8a82dc"
+    },
+    {
+      "path": "assets/source/memes/mem-04-daodun-user-reference.png",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 21424,
+      "sha256": "4ac8bde27fd6e7335525a0421c83f096c0a784a46bd16026305c67946609bbca"
+    },
+    {
+      "path": "assets/source/memes/mem-05-miaocuijiao-corn-cones-bbji.png",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 596317,
+      "sha256": "14c5d9898f837fc66b20b0e2bed8446f776d6fdeb04caaec916e0cbba39d59ec"
+    },
+    {
+      "path": "assets/source/memes/mem-05-miaocuijiao-corn-ears-bbji.gif",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 1585386,
+      "sha256": "a848566d67a55d59703056f3b731125f09e25d671cc659ca29e8a1801d68b8f4"
+    },
+    {
+      "path": "assets/source/memes/mem-05-miaocuijiao-guapi-sina-ears.jpg",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 138246,
+      "sha256": "7b405acf2f2d77f1042dfbe879b1b05a7be7d3b6ffe0b9bd9358e5c2afe052ac"
+    },
+    {
+      "path": "assets/source/memes/mem-05-miaocuijiao-guapi-sina-no-ears.jpg",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 149001,
+      "sha256": "39fe6f7d8bf441595d3a799c92b0fbbe6d60dbab65760feda97d565f72ee523f"
+    },
+    {
+      "path": "assets/source/memes/mem-05-miaocuijiao-user-reference.jpg",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 10348,
+      "sha256": "d0fb7c3080d74908da141b1c5a2739521657254be0dc6b39a14b49d47ea23a19"
+    },
+    {
+      "path": "assets/source/memes/mem-06-caodiniu-hdslb-side-1072.webp",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 22634,
+      "sha256": "16c51f0bbc7bfaa65fcff6074b4238228e3f98eec2b153466e0bc9fd1a66bf84"
+    },
+    {
+      "path": "assets/source/memes/mem-06-caodiniu-user-reference.jpg",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 17462,
+      "sha256": "ff542c4370c62d42e41b6f890c2781098e83c06f6e455f161c771ecc6f0e551c"
+    },
+    {
+      "path": "assets/source/memes/mem-07-gugugaga-bili-snow-1920.jpg",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 219089,
+      "sha256": "5e01443f3f51b08d8d914dbae2c76a1b40ca71b26a80c93459db2ede6dd6421e"
+    },
+    {
+      "path": "assets/source/memes/mem-07-gugugaga-user-reference.jpg",
+      "zone": "source-memes",
+      "release": "never",
+      "status": "prototype-only",
+      "category": "reference",
+      "bytes": 19594,
+      "sha256": "40658e194938ac0859fc5b56a7dc748f99b05be2113d19487a1d8c29b6f3058b"
+    },
+    {
+      "path": "public/licenses/eventemitter3-MIT.txt",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "license",
+      "bytes": 1082,
+      "sha256": "3aecc12b1cb28832b5f65ab64291de96568c3f236a74d646281b4491f7bcadbf"
+    },
+    {
+      "path": "public/licenses/ma-shan-zheng-OFL.txt",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "license",
+      "bytes": 4394,
+      "sha256": "37784825d863bab31cdff1f4bfabae5b8d8e9913b91db2064a6b803b2edc92db"
+    },
+    {
+      "path": "public/licenses/phaser-MIT.txt",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "license",
+      "bytes": 1120,
+      "sha256": "d59c20a9deb5dc240614b428dce5246ae561d15efeeebea0e069d73f0a78fbff"
+    },
+    {
+      "path": "public/rumors/latest.json",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "content",
+      "bytes": 13416,
+      "sha256": "6f888ffdad8861f97156b8a6c622e7a98793700ea7d43c5c67b89ef698a750db"
+    },
+    {
+      "path": "public/rumors/v1.json",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "content",
+      "bytes": 5790,
+      "sha256": "b0f713de71a8bfca6a3782cd9d78f0afe21c96b496be34954affc5631893f513"
+    },
+    {
+      "path": "public/rumors/v2.json",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "content",
+      "bytes": 7097,
+      "sha256": "f08524286e157daa3240315373ccf60eb43129319ca93d088944e44e77c3a832"
+    },
+    {
+      "path": "public/rumors/v3.json",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "content",
+      "bytes": 8370,
+      "sha256": "13f2d7d174d3d9a10530ba9c9d654bcb468201fb2d43cd44984b71233216cc26"
+    },
+    {
+      "path": "public/rumors/v4.json",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "content",
+      "bytes": 9701,
+      "sha256": "b2769b4e632ac49ed6789f1316bb6bfde0db4ffefc13af2ab0e912511078f699"
+    },
+    {
+      "path": "public/rumors/v5.json",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "content",
+      "bytes": 10961,
+      "sha256": "90ece2a65c8a38a8eca18529d2a80a37c06086f2bde8e016a581b6a9683b874f"
+    },
+    {
+      "path": "public/rumors/v6.json",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "content",
+      "bytes": 12199,
+      "sha256": "82a2193e51b7d7249641bdb0b9d731c898a232ffd927b1b96f996dc0745b7b24"
+    },
+    {
+      "path": "public/rumors/v7.json",
+      "zone": "public",
+      "release": "default",
+      "status": "cleared",
+      "category": "content",
+      "bytes": 13416,
+      "sha256": "6f888ffdad8861f97156b8a6c622e7a98793700ea7d43c5c67b89ef698a750db",
+      "duplicateOf": "public/rumors/latest.json"
+    }
+  ]
+}

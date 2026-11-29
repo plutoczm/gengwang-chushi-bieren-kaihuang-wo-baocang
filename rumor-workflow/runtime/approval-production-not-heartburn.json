@@ -1,0 +1,69 @@
+{
+  "draft": {
+    "source": {
+      "id": "not-heartburn-stall",
+      "name": "不烧心（AI短剧良心摊主台词）",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34288549",
+      "platform": "澎湃新闻·澎湃号（经济观察网评论）",
+      "publisher": "经济观察网 苏斯楠",
+      "references": [
+        "https://www.thepaper.cn/newsDetail_forward_34288549"
+      ],
+      "discoveredAt": "2026-11-23T12:00:00.000Z",
+      "verifiedAt": "2026-11-23T12:24:54.930Z",
+      "context": "澎湃号2026-10-20转载经济观察网评论，作者苏斯楠。文中记录“贵是贵点，但吃了不烧心”等台词在多个AI短剧餐饮摊贩口中出现并成为全网热梗，并引述央广网《看丹观察》对同质化的批评；未直取短剧原片、演员肖像或央广网原文。",
+      "meaning": "从“吃了不刺激肠胃”引申为靠谱、实在、不糊弄；用于夸商家用料、做事态度或关系让人放心，也反讽流水线式的良心人设。",
+      "adaptation": "换成村口两家煎饼摊：东头便宜两文，西头老周贵两文并坚持现磨。两条分支只演出问用料和举价目，不发生真实交易或经济结算；不使用原剧画面、人物或台词原文，限时建议至12月20日。",
+      "validUntil": "2026-12-20T00:00:00.000Z",
+      "safety": "reviewed-safe",
+      "mediaRights": "no-external-media",
+      "rightsBasis": "短剧原片、演员肖像和评论配图的权利未取得；只借用“贵一点但让人放心”的通用语义，使用原创摊主、食物、价格与对白，未下载、复用或改编任何媒体，也未照抄原剧整段台词。"
+    },
+    "generation": "qoder",
+    "createdAt": "2026-11-23T12:27:41.416Z",
+    "event": {
+      "id": "not-heartburn-stall",
+      "category": "stall",
+      "trigger": "sale",
+      "title": "贵两文，吃完不烧心",
+      "dialogue": "街口两家煎饼摊，东头便宜两文，西头老周贵两文。有人问老周凭啥，他舀起一勺面糊：「贵两文，图个吃完不烧心。」说完自己先笑了：「这话咋这么耳熟？」",
+      "cooldownMs": 1800000,
+      "window": {
+        "startsAt": "2026-11-23T12:24:54.930Z",
+        "endsAt": "2026-12-20T00:00:00.000Z"
+      },
+      "origin": "adapted",
+      "sourceId": "not-heartburn-stall",
+      "choices": [
+        {
+          "id": "ask-ingredients",
+          "label": "敲敲案板，问他用料",
+          "action": "tap",
+          "outcome": "老周把面盆往前一推：「面是今早磨的，酱也没兑水。」他顿了顿，「贵两文，全在你看不见的地方。」",
+          "reward": 0
+        },
+        {
+          "id": "raise-sign",
+          "label": "帮他把价目举高",
+          "action": "lift",
+          "outcome": "你把木牌举过摊棚，老周顺势念了一遍。排队的人听见「今早现磨」，没人再问那两文贵在哪。",
+          "reward": 0
+        }
+      ]
+    }
+  },
+  "review": {
+    "scope": "production",
+    "reviewer": "Qoder 内容审查（用户授权发布）",
+    "notes": "用户 2026-11-24 确认接入公开奇闻包。核对澎湃号转载经济观察网记录，只借用“贵一点但让人放心”的通用语义；老周、煎饼摊、现磨面糊和两条分支均为原创，未使用短剧原片、演员肖像、评论配图或整段原台词。两项奖励均为零，不发生真实交易；窗口至 2026-12-20。",
+    "checks": {
+      "structure": true,
+      "source": true,
+      "content": true,
+      "rights": true,
+      "economy": true
+    }
+  },
+  "reviewedAt": "2026-11-24T11:55:39.562Z",
+  "sha256": "457c09797f0e1a41cb7448c4d2c20d57ee3dc524d9f1649f78cc51cd930795a0"
+}

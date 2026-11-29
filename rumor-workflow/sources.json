@@ -1,0 +1,206 @@
+{
+  "verified": [
+    {
+      "id": "rubber-duck-debugging",
+      "name": "橡皮鸭调试法",
+      "url": "https://rubberduckdebugging.com/",
+      "platform": "Rubber Duck Debugging 专题站",
+      "publisher": null,
+      "references": ["https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/"],
+      "discoveredAt": "2026-11-22T12:18:21.000Z",
+      "verifiedAt": "2026-11-22T12:18:21.000Z",
+      "context": "专题站公开讲述面对一个无生命的对象逐步解释流程的办法，并注明是自己接触到的转述。书目链接用于交叉核对版本和作者。无需依赖热点时效。",
+      "meaning": "逐步把意图和实际动作说出来时，讲述者可能自己发现遗漏。",
+      "adaptation": "把讲述对象换成吴家村的泥鸭摆件，把流程换成虚构的村道巡查，只采用自我解释的通用机制。",
+      "validUntil": "2026-12-20T00:00:00.000Z",
+      "safety": "reviewed-safe",
+      "mediaRights": "no-external-media",
+      "rightsBasis": "仅使用通用方法，原创文字、村民和道具。原站、书籍和其他媒体的图片、录音、引文及原台词均未授权用于本项目。"
+    },
+    {
+      "id": "big-water-watering-can",
+      "prop": "watering-can",
+      "name": "喝大水（大水理论）",
+      "url": "https://hb.dzwww.com/p/paV5iLTKPG4.html",
+      "platform": "抖音（传播起点）；海报新闻转载界面新闻（已核验）",
+      "publisher": "长安二球（两篇公开报道具名归因，首发帖未直验）",
+      "references": ["https://k.sina.cn/article_5953189932_162d6782c067052f5y.html?from=health"],
+      "discoveredAt": "2026-11-23T01:49:00.000Z",
+      "verifiedAt": "2026-11-23T01:49:40.348Z",
+      "context": "界面新闻经海报新闻转载的10月28日报道将起点追溯到2026年9月底长安二球的抖音短视频，10月初二创上抖音热榜并扩散至微博。10月29日新浪刊载的顶尖广告报道也归因于该账号。两篇均可读，均未见首发视频直链。",
+      "meaning": "网友戏称用大瓶白水替代甜饮，晒大瓶打卡，把省事省钱的选择说得煞有介事。笑点是把普通日用品郑重其事地当成身份标志。",
+      "adaptation": "建议限时至北京时间12月7日零点。只借用大号日用品被吹捧的反差，换成田埂上不便转弯的大喷壶。两条分支只演出试摆空壶或转向安排水勺，不发生实际浇水或结算。",
+      "validUntil": "2026-12-06T16:00:00.000Z",
+      "safety": "reviewed-safe",
+      "mediaRights": "no-external-media",
+      "rightsBasis": "来源涉及第三方短视频、截图和报道配图，权利未核明。草稿只采用通用反差，使用原创村民对白、空壶和水勺动作；没有下载、复用或改编第三方媒体，也没有照抄口号。"
+    },
+    {
+      "id": "layered-subsidy-roast-potato",
+      "name": "层层补贴烤地瓜",
+      "url": "https://news.china.com/socialgd/10000169/20261110/49858908_all.html",
+      "platform": "哈尔滨日报（原视频）；中华网转载（已核验）",
+      "publisher": "哈尔滨日报；中华网转载（原视频未直取，摊主未具名）",
+      "references": [],
+      "discoveredAt": "2026-11-23T02:55:00.000Z",
+      "verifiedAt": "2026-11-23T03:19:30.000Z",
+      "context": "2026年11月9日哈尔滨日报发布街头烤薯摊视频，摊主用喇叭喊出原价1688元、国补1000元、省补600元、店补80元、到手8元；羊城晚报等转载，11月10日登上头条热榜。中华网转述称摊主身份和具体位置未披露，实际售价8元，所谓原价与补贴是玩笑话术；本轮未直取哈尔滨日报原视频。",
+      "meaning": "把电商大促的‘原价—补贴—到手价’话术搬到街边小摊，用夸张的数字落差制造反差；大家买的是街头幽默和情绪价值，不是真打折。",
+      "adaptation": "只借用‘层层补贴’的话术结构，数字、名目、人物和道具全部原创：虚构摊主赵婶、烤薯、木牌，原价八百八十八文，村口补五百、集市补三百、摊上让七十，到手十八文。不出现原视频、摊主形象、‘爱马仕’等品牌或原口号。限时建议至12月20日。",
+      "validUntil": "2026-12-20T00:00:00.000Z",
+      "safety": "reviewed-safe",
+      "mediaRights": "no-external-media",
+      "rightsBasis": "哈尔滨日报原视频、摊主肖像及转载配图的权利未取得。草稿只采用‘原价—多层补贴—到手价’的通用话术结构，使用原创人物、数字、道具和对白，未下载、复用或改编任何媒体，也未照抄原口号。"
+    },
+    {
+      "id": "mogging-word-of-year",
+      "name": "Mogging（碾压式胜出）",
+      "url": "https://epaper.gmw.cn/wzb/html/content/202611/11/content_30021.html",
+      "platform": "光明网《文摘报》转载《文汇报》（已核验）",
+      "publisher": "《文汇报》余润坤；光明网《文摘报》转载",
+      "references": [],
+      "discoveredAt": "2026-11-23T02:55:00.000Z",
+      "verifiedAt": "2026-11-23T03:19:30.000Z",
+      "context": "柯林斯英语词典2026年11月3日公布年度词汇mogging；光明网《文摘报》11月11日转载《文汇报》余润坤稿，称其释义为在容貌、气场、状态等维度明显压过他人，语料库使用频率一年增长210%，使用者集中在Z世代和α世代。",
+      "meaning": "指一方优势过大，让另一方在对比中显得黯然失色；常带戏谑，也折射社交媒体里的比较焦虑。语义已从外貌比较扩展到比赛、游戏、作品等广泛场景。",
+      "adaptation": "把‘碾压式胜出’换成村口灵兽比试：老鸭气势太足，新来的小兽不肯出场。只借用‘一方明显压过另一方’的处境，改成两条温和分支：替小兽壮胆，或请周婶把老鸭抱后半步重新量线。不评价外貌，不使用原报道措辞、图片或视频。限时建议至12月20日。",
+      "validUntil": "2026-12-20T00:00:00.000Z",
+      "safety": "reviewed-safe",
+      "mediaRights": "no-external-media",
+      "rightsBasis": "光明网版面、文汇报原文及配图的权利未取得。草稿只采用‘优势悬殊导致一方退场’的通用情境，使用原创灵兽、村民、对白和动作，未下载、复用或改编任何媒体，也未引用原文句子。"
+    },
+    {
+      "id": "not-heartburn-stall",
+      "name": "不烧心（AI短剧良心摊主台词）",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34288549",
+      "platform": "澎湃新闻·澎湃号（经济观察网评论）",
+      "publisher": "经济观察网 苏斯楠",
+      "references": ["https://www.thepaper.cn/newsDetail_forward_34288549"],
+      "discoveredAt": "2026-11-23T12:00:00.000Z",
+      "verifiedAt": "2026-11-23T12:24:54.930Z",
+      "context": "澎湃号2026-10-20转载经济观察网评论，作者苏斯楠。文中记录“贵是贵点，但吃了不烧心”等台词在多个AI短剧餐饮摊贩口中出现并成为全网热梗，并引述央广网《看丹观察》对同质化的批评；未直取短剧原片、演员肖像或央广网原文。",
+      "meaning": "从“吃了不刺激肠胃”引申为靠谱、实在、不糊弄；用于夸商家用料、做事态度或关系让人放心，也反讽流水线式的良心人设。",
+      "adaptation": "换成村口两家煎饼摊：东头便宜两文，西头老周贵两文并坚持现磨。两条分支只演出问用料和举价目，不发生真实交易或经济结算；不使用原剧画面、人物或台词原文，限时建议至12月20日。",
+      "validUntil": "2026-12-20T00:00:00.000Z",
+      "safety": "reviewed-safe",
+      "mediaRights": "no-external-media",
+      "rightsBasis": "短剧原片、演员肖像和评论配图的权利未取得；只借用“贵一点但让人放心”的通用语义，使用原创摊主、食物、价格与对白，未下载、复用或改编任何媒体，也未照抄原剧整段台词。"
+    },
+    {
+      "id": "handmade-village-cart",
+      "name": "手搓（自己动手做）",
+      "url": "https://news.yunnan.cn/system/2026/06/29/034060412.shtml",
+      "platform": "云南网转载人民网－人民日报海外版",
+      "publisher": "人民日报海外版 辛艳艳",
+      "references": [],
+      "discoveredAt": "2026-11-23T12:00:00.000Z",
+      "verifiedAt": "2026-11-23T12:24:54.561Z",
+      "context": "云南网2026-06-29转载人民网－人民日报海外版《年轻人为何爱“手搓”？（新媒视点）》，作者辛艳艳。文中把“手搓经济”定义为个人或小团队借助AI、开源代码和3D打印，把创意快速做成产品，并举“小猫补光灯”“在么在么”为例；本轮未直取报纸版面或其他转载页。",
+      "meaning": "不依赖现成流水线，自己动手把想法做成能用的东西；重点在可参与、可修改和快速试错，常带“虽不完美但是我做的”的自得。",
+      "adaptation": "建造区老秦用边角木料手搓一辆小推车；两条分支分别照旧图纸打磨、先搭能用的架子。只演出刨木、量线和试推，不产生真实建造、库存或经济结算。机制建议常驻，本轮上线窗口至2027-01-05。",
+      "validUntil": "2027-01-05T00:00:00.000Z",
+      "safety": "reviewed-safe",
+      "mediaRights": "no-external-media",
+      "rightsBasis": "报道版面、配图和文中产品图片的权利未取得；只采用“个人动手做小物件”的通用概念，使用原创木匠、推车、动作和对白，未下载、复用或改编任何媒体，也未引用报道原句作为角色台词。"
+    }
+  ],
+  "unverifiedCandidates": [
+    {
+      "name": "大水理论",
+      "links": ["https://m.thepaper.cn/newsdetail_forward_34357839", "https://finance.sina.cn/cj/2026-10-30/detail-iniwyfwc8323108.d.html"],
+      "publisher": "微热点研究院（澎湃号报道发布者）；最初短视频账号待复核",
+      "discoveredAt": "2026-11-23T01:50:08.580Z",
+      "context": "澎湃号记录 2026 年 10 月 5 日抖音热榜上的全网进入大水时代，随后出现晒大水壶等模仿。",
+      "meaning": "把装水容器夸大到有仪式感，早期流传带有戏谑和身份标签。",
+      "adaptation": "摊主做了比摊位还宽的巡村茶壶，选择给茶壶装车轮或改成分茶站。只用原创器物和对白。",
+      "lifetime": "短期限时",
+      "mediaRights": "报道和短视频的配图、录音、截帧许可未确认，候选只保留文字概念。",
+      "note": "WebSearch 找到传播线索，WebFetch 已核对报道正文和日期。进入待审核候选库。"
+    },
+    {
+      "name": "奶蛙立牌接力",
+      "links": ["https://news.sina.cn/sx/2026-11-17/detail-iniyzswf7636444.d.html", "https://news.southcn.com/node_08203b6b14/5c38574ae9.shtml"],
+      "publisher": "新浪商讯、南方网（报道渠道）；最先发起接力者待复核",
+      "discoveredAt": "2026-11-23T01:50:08.580Z",
+      "context": "11 月有校园立牌被依次发现、拍照、放到下一处的报道。",
+      "meaning": "共同参与的移动道具和线索接力，乐趣来自猜测它下一站去哪。",
+      "adaptation": "用原创萝卜木牌替代品牌视觉。顺着井台和磨坊的木签寻找，找到后选留谜题或把木牌送回粮仓。",
+      "lifetime": "原创道具与谜题可常驻",
+      "mediaRights": "原品牌立牌、拍摄照片和视频权利未确认。",
+      "note": "WebSearch 与 WebFetch 交叉核对 11 月 17 日和 19 日报道。进入待审核候选库。"
+    },
+    {
+      "name": "背手负鼠",
+      "links": ["https://news.qq.com/rain/a/20260526A08VDB00", "https://www.sixthtone.com/news/1018605"],
+      "note": "项目此前已核查的传播线索。原始首发及改编权待核实。"
+    },
+    {
+      "name": "功夫小猫",
+      "links": ["https://k.sina.cn/article_7879923693_m1d5ae17ed03301y150.html", "https://cj.sina.com.cn/articles/view/7879776328/1d5abd84806802eu7y"],
+      "note": "项目此前已核查的传播线索。原始首发、画面和配乐权利待核实。"
+    },
+    {
+      "name": "酱板鸭",
+      "links": ["https://www.36kr.com/p/3740706348318980", "https://www.chinanews.com.cn/cj/shipin/cns/2026/04-08/news1050967.shtml"],
+      "note": "项目此前已登记的报道和采访。首发原件及正式改编权待核实。"
+    },
+    {
+      "name": "刀盾犬",
+      "links": ["https://www.tiktok.com/@muchen1117/video/7610661992361233685", "https://knowyourmeme.com/memes/drog-what-the-dog-doing", "https://9gag.com/gag/aNg9LzG"],
+      "note": "项目此前已登记的早期发布和溯源。权利人及许可待核实。"
+    },
+    {
+      "name": "妙脆角猫",
+      "links": ["https://m.douban.com/photos/album/62633794", "https://www.bilibili.com/video/BV1SxK26YEop"],
+      "note": "项目此前已登记的猫原型及后续衍生。最早改图及许可待核实。"
+    },
+    {
+      "name": "狗熊哆嗦毛（鼓子秧歌动律）",
+      "links": ["https://www.dzwww.com/news/sdnews/202611/t20261117_18309928.htm", "https://epaper.gmw.cn/gmrb/html/content/202611/04/content_29048.html", "https://sdxw.iqilu.com/share/YS0yMS0xNzQ5MTgyNQ.html"],
+      "publisher": "海报新闻编辑 李强；明文军为央视《开讲啦》讲述人",
+      "discoveredAt": "2026-11-24T12:20:00.000Z",
+      "context": "海报新闻2026-11-17报道央视《开讲啦》11月14日节目，明文军讲述该动律来自山东济南商河鼓子秧歌；光明日报11月4日与闪电新闻11月15日交叉报道。教学片段被网友重新发现后走红。",
+      "meaning": "把乡土劳动中的沉、颤、弹做成憨直有力的舞蹈动作；网友看重从脚底发力、先沉后弹的节奏感。",
+      "adaptation": "打谷场收工后，老韩教后生抖谷穗；两条分支只演出跟拍踩步或自创晃法，不结算收成、库存或经济。机制建议常驻，本轮上线窗口至2027-01-05。",
+      "lifetime": "机制建议常驻，本轮上线窗口至2027-01-05",
+      "mediaRights": "报道、央视节目片段、教学视频和配图权利未取得；候选只保留文字概念，不下载、复用或改编媒体。",
+      "note": "WebSearch 与 WebFetch 已核对海报新闻、光明日报和闪电新闻；事件草稿保存在 runtime/manual-candidates-2026-11-24.json，等待人工五项审查。"
+    },
+    {
+      "name": "闪身步（花鼓灯步法）",
+      "links": ["https://epaper.gmw.cn/gmrb/html/content/202611/04/content_29048.html", "https://m.thepaper.cn/newsdetail_forward_34477333", "https://www.sina.cn/news/detail/5356750655980409.html"],
+      "publisher": "光明日报 朱怡淼（南京师范大学教授）",
+      "discoveredAt": "2026-11-24T12:20:00.000Z",
+      "context": "光明日报2026-11-04第13版评论记录闪身步出自国家级非遗安徽花鼓灯，源自赵铁春2018年前后录制的教学视频；2026年教学视频被网友翻出后走红。澎湃新闻11月13日报道其在两岸引发模仿。",
+      "meaning": "腰腹发力、手脚反向配合，重心快速平移；原本是花鼓灯基础步法，走红后成为通勤、让路等日常场景里的幽默模仿。",
+      "adaptation": "村口窄道错身让担：周婶教后生腰一拧、肩一错；两条分支只演出学步错身或先挪开路边竹筐，不改变道路、碰撞或经营数值。机制建议常驻，本轮上线窗口至2027-01-05。",
+      "lifetime": "机制建议常驻，本轮上线窗口至2027-01-05",
+      "mediaRights": "报道版面、教学视频、综艺片段和配图权利未取得；候选只保留文字概念，不下载、复用或改编媒体。",
+      "note": "WebSearch 与 WebFetch 已核对光明日报与澎湃新闻；事件草稿保存在 runtime/manual-candidates-2026-11-24.json，等待人工五项审查。"
+    },
+    {
+      "name": "摊主舞者（摆摊跳舞引流）",
+      "links": ["https://hunan.voc.com.cn/news/202611/34260738.html"],
+      "publisher": "华声在线 曹茜茜（通讯员 马小婷）",
+      "discoveredAt": "2026-11-28T15:05:00.000Z",
+      "context": "华声在线2026-11-15报道，长沙牛津街夜市两名舞蹈专业毕业生摆摊卖奶皮子冰牛奶，在摊前直播跳舞招徕客人，路人调侃“现在摆摊还得会跳舞？”。报道还写到社区免费摊位与街道协助办执照。",
+      "meaning": "把才艺变成摊位招牌、用表演招徕人气；也指摆摊除了卖货还得有点“才艺”才容易被看见，带着慢创业的松弛感。",
+      "adaptation": "吴家村自家摊前原创村民支起木架踮脚扬腕招客，乡亲打趣“摆摊还得会跳舞”；两条分支只演出跟着起舞或先摆齐货再比划，不产生真实成交、报价或经济结算。",
+      "lifetime": "限时至北京时间2026-12-31；机制可常驻",
+      "mediaRights": "报道配图、直播视频、摊主肖像及音乐权利未核明；候选只保留文字概念，不下载、复用或改编媒体。",
+      "note": "WebSearch 与 WebFetch 已核对华声在线报道正文、日期与记者；事件草稿保存在 runtime/manual-candidates-2026-11-28.json，等待人工五项审查。"
+    },
+    {
+      "name": "预制XX（标准化去个性）",
+      "links": ["https://jyt.ah.gov.cn/content/article/40778280", "https://tel.dapenti.com/blog/more-new-v5.asp?id=196534&name=xilei"],
+      "publisher": "《咬文嚼字》编辑部；安徽省教育厅转载",
+      "discoveredAt": "2026-11-28T15:05:00.000Z",
+      "context": "安徽省教育厅2025-12-31转载《咬文嚼字》“2025年十大流行语”，“预制XX”因预制菜公共话题走红，引申为标准化、流程化、去个性化地打造人和事；2026年11月仍见于语文试卷与网络讨论。",
+      "meaning": "用“预制”比喻被标准化、批量做出来的东西，少了现做的个性和烟火气，用来调侃千篇一律、按模板出品的做法。",
+      "adaptation": "田埂边收货时的选择：乡亲建议统一“标准菜包”提前备货，也有人坚持现收现卖；两条分支只演端起标准包比一比或转身现摘，不改地块、库存、报价或经济。",
+      "lifetime": "机制可常驻，本轮窗口至2027-01-05",
+      "mediaRights": "转载页面、试卷与博客文字权利未取得；候选只保留通用语义与原创对白，不下载、复用或改编媒体，不采用围绕未成年人的争议用法。",
+      "note": "WebSearch 与 WebFetch 已核对安徽省教育厅转载正文与日期；事件草稿保存在 runtime/manual-candidates-2026-11-28.json，等待人工五项审查。"
+    }
+  ]
+}

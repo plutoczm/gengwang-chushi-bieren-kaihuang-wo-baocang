@@ -1,0 +1,67 @@
+{
+  "draft": {
+    "source": {
+      "id": "handmade-village-cart",
+      "name": "手搓（自己动手做）",
+      "url": "https://news.yunnan.cn/system/2026/06/29/034060412.shtml",
+      "platform": "云南网转载人民网－人民日报海外版",
+      "publisher": "人民日报海外版 辛艳艳",
+      "references": [],
+      "discoveredAt": "2026-11-23T12:00:00.000Z",
+      "verifiedAt": "2026-11-23T12:24:54.561Z",
+      "context": "云南网2026-06-29转载人民网－人民日报海外版《年轻人为何爱“手搓”？（新媒视点）》，作者辛艳艳。文中把“手搓经济”定义为个人或小团队借助AI、开源代码和3D打印，把创意快速做成产品，并举“小猫补光灯”“在么在么”为例；本轮未直取报纸版面或其他转载页。",
+      "meaning": "不依赖现成流水线，自己动手把想法做成能用的东西；重点在可参与、可修改和快速试错，常带“虽不完美但是我做的”的自得。",
+      "adaptation": "建造区老秦用边角木料手搓一辆小推车；两条分支分别照旧图纸打磨、先搭能用的架子。只演出刨木、量线和试推，不产生真实建造、库存或经济结算。机制建议常驻，本轮上线窗口至2027-01-05。",
+      "validUntil": "2027-01-05T00:00:00.000Z",
+      "safety": "reviewed-safe",
+      "mediaRights": "no-external-media",
+      "rightsBasis": "报道版面、配图和文中产品图片的权利未取得；只采用“个人动手做小物件”的通用概念，使用原创木匠、推车、动作和对白，未下载、复用或改编任何媒体，也未引用报道原句作为角色台词。"
+    },
+    "generation": "qoder",
+    "createdAt": "2026-11-23T12:27:41.775Z",
+    "event": {
+      "id": "handmade-village-cart",
+      "category": "build",
+      "trigger": "build",
+      "title": "边角料手搓的小车",
+      "dialogue": "建造区角落，老秦把几块短木条拼成一辆小推车。有人笑他费事，他拿刨子刮了刮边：「买现成的快，可这几块料是我挑的，哪儿不顺手动哪儿。」",
+      "cooldownMs": 1800000,
+      "window": {
+        "startsAt": "2026-11-23T12:24:54.561Z",
+        "endsAt": "2027-01-05T00:00:00.000Z"
+      },
+      "origin": "adapted",
+      "sourceId": "handmade-village-cart",
+      "choices": [
+        {
+          "id": "follow-plan",
+          "label": "照旧图纸慢慢打磨",
+          "action": "slide",
+          "outcome": "你按住图纸，老秦把轮子一点点找圆。推到第三圈，车把终于不晃了。他拍拍车沿：「慢是慢，推起来稳。」",
+          "reward": 0
+        },
+        {
+          "id": "make-it-work",
+          "label": "先搭个能用的架子",
+          "action": "lift",
+          "outcome": "你们先把车架立起来，缺的横档用麻绳一绑。老秦试着推了两步，笑了：「先能用，再慢慢顺。手搓就这点好，改起来不心疼。」",
+          "reward": 0
+        }
+      ]
+    }
+  },
+  "review": {
+    "scope": "production",
+    "reviewer": "Qoder 内容审查（用户授权发布）",
+    "notes": "用户 2026-11-24 确认接入公开奇闻包。核对云南网转载人民日报海外版来源记录，只采用“个人动手做小物件”的通用概念；老秦、小推车、刨木和试推均为原创，未使用报道版面、配图或原句。两项奖励均为零，不产生真实建造或库存变化；窗口至 2027-01-05。",
+    "checks": {
+      "structure": true,
+      "source": true,
+      "content": true,
+      "rights": true,
+      "economy": true
+    }
+  },
+  "reviewedAt": "2026-11-24T11:55:39.301Z",
+  "sha256": "47c6a6ba5ca6ce6e26285f415a9830d0b528fd16dfbaeda4ded67335b7fd5e48"
+}

@@ -1,0 +1,53 @@
+{
+  "source": {
+    "id": "rubber-duck-debugging",
+    "name": "橡皮鸭调试法",
+    "url": "https://rubberduckdebugging.com/",
+    "platform": "Rubber Duck Debugging 专题站",
+    "publisher": null,
+    "references": [
+      "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/"
+    ],
+    "discoveredAt": "2026-11-22T12:18:21.000Z",
+    "verifiedAt": "2026-11-22T12:18:21.000Z",
+    "context": "专题站公开讲述面对一个无生命的对象逐步解释流程的办法，并注明是自己接触到的转述。书目链接用于交叉核对版本和作者。无需依赖热点时效。",
+    "meaning": "逐步把意图和实际动作说出来时，讲述者可能自己发现遗漏。",
+    "adaptation": "把讲述对象换成吴家村的泥鸭摆件，把流程换成虚构的村道巡查，只采用自我解释的通用机制。",
+    "validUntil": "2026-12-20T00:00:00.000Z",
+    "safety": "reviewed-safe",
+    "mediaRights": "no-external-media",
+    "rightsBasis": "仅使用通用方法，原创文字、村民和道具。原站、书籍和其他媒体的图片、录音、引文及原台词均未授权用于本项目。"
+  },
+  "generation": "qoder",
+  "createdAt": "2026-11-24T11:55:27.943Z",
+  "event": {
+    "id": "rubber-duck-debugging",
+    "category": "village",
+    "trigger": "explore",
+    "title": "泥鸭不肯点头",
+    "dialogue": "吴伯蹲在岔口，把巡路顺序念给井沿的泥鸭听。「先收西边灯，再收东边灯……奇怪，回来的时候我拿什么照路？」",
+    "cooldownMs": 1800000,
+    "window": {
+      "startsAt": "2026-11-22T12:18:21.000Z",
+      "endsAt": "2026-12-20T00:00:00.000Z"
+    },
+    "origin": "adapted",
+    "sourceId": "rubber-duck-debugging",
+    "choices": [
+      {
+        "id": "turn-duck",
+        "label": "把泥鸭转向最后一盏灯",
+        "action": "turn",
+        "outcome": "吴伯沿鸭嘴方向一瞧，把原本挂在最后的灯改成随身提着。「它这次可省了我一趟摸黑。」他递来一枚巡路工钱。",
+        "reward": 1
+      },
+      {
+        "id": "tap-map",
+        "label": "敲敲井沿，请吴伯再走一遍",
+        "action": "tap",
+        "outcome": "吴伯拿手指沿着井沿比划一圈，自己停在黑灯的地方。「懂了。最后那盏明早再收，我还能多看一眼天亮。」",
+        "reward": 0
+      }
+    ]
+  }
+}

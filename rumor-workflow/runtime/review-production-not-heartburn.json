@@ -1,0 +1,6 @@
+{
+  "scope": "production",
+  "reviewer": "Qoder 内容审查（用户授权发布）",
+  "notes": "用户 2026-11-24 确认接入公开奇闻包。核对澎湃号转载经济观察网记录，只借用“贵一点但让人放心”的通用语义；老周、煎饼摊、现磨面糊和两条分支均为原创，未使用短剧原片、演员肖像、评论配图或整段原台词。两项奖励均为零，不发生真实交易；窗口至 2026-12-20。",
+  "checks": { "structure": true, "source": true, "content": true, "rights": true, "economy": true }
+}

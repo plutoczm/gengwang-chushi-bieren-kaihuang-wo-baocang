@@ -1,0 +1,128 @@
+{
+  "createdAt": "2026-11-24T12:25:05.000Z",
+  "status": "requires-human-review",
+  "publishedPackages": 0,
+  "note": "两条吴家村奇闻改编候选，仅保存在项目待审候选区；未调用 approve/publish，未改动 public/rumors/latest.json。",
+  "candidates": [
+    {
+      "status": "requires-human-review",
+      "review": {
+        "structure": "pending",
+        "source": "pending",
+        "content": "pending",
+        "rights": "pending",
+        "economy": "pending"
+      },
+      "source": {
+        "id": "yangge-shiver-step",
+        "name": "狗熊哆嗦毛（鼓子秧歌动律）",
+        "url": "https://www.dzwww.com/news/sdnews/202611/t20261117_18309928.htm",
+        "platform": "大众网·海报新闻（已核验）",
+        "publisher": "海报新闻编辑 李强；明文军为央视《开讲啦》讲述人",
+        "references": [
+          "https://epaper.gmw.cn/gmrb/html/content/202611/04/content_29048.html",
+          "https://sdxw.iqilu.com/share/YS0yMS0xNzQ5MTgyNQ.html"
+        ],
+        "discoveredAt": "2026-11-24T12:20:00.000Z",
+        "verifiedAt": "2026-11-24T12:24:55.000Z",
+        "context": "海报新闻2026-11-17报道央视《开讲啦》11月14日节目，北京舞蹈学院教授明文军讲述该动律来自山东济南商河鼓子秧歌，老艺人以狗熊抖毛作比；光明日报11月4日与闪电新闻11月15日交叉报道。教学片段被网友重新发现后走红。",
+        "meaning": "把乡土劳动中的沉、颤、弹做成憨直有力的舞蹈动作；网友模仿时看重的是从脚底发力、先沉后弹的节奏感，而非单纯晃动。",
+        "adaptation": "改成打谷场收工后的抖谷穗比划：老韩教后生先沉肩再抖腕。两条分支只演出跟拍踩步或自创晃法，不结算收成、库存或经济。机制建议常驻，本轮上线窗口至2027-01-05。",
+        "validUntil": "2027-01-05T00:00:00.000Z",
+        "safety": "reviewed-safe",
+        "mediaRights": "no-external-media",
+        "rightsBasis": "报道、央视节目片段、教学视频和配图的权利未取得；只采用从脚底发力、先沉后弹的通用动作概念，使用原创村民、打谷场、对白和动作，未下载、复用或改编任何媒体，也未照抄节目台词。"
+      },
+      "event": {
+        "id": "yangge-shiver-step",
+        "category": "farm",
+        "trigger": "harvest",
+        "title": "打谷场上的哆嗦步",
+        "dialogue": "收完最后一垄，老韩把簸箕往场边一放，先沉肩再抖腕：「隆咚哐！抖谷穗不是乱晃，劲儿得从脚底上来。」几个后生已经跟着学成了一团。",
+        "cooldownMs": 1800000,
+        "window": {
+          "startsAt": "2026-11-24T12:24:55.000Z",
+          "endsAt": "2027-01-05T00:00:00.000Z"
+        },
+        "origin": "adapted",
+        "sourceId": "yangge-shiver-step",
+        "choices": [
+          {
+            "id": "follow-the-beat",
+            "label": "跟着鼓点沉下去再弹起",
+            "action": "hop",
+            "outcome": "你踩住十字步，跟着老韩的拍子先沉后弹，簸箕里的谷穗抖得匀。老韩点头：「像那么回事，明年村庆你站头一排。」",
+            "reward": 0
+          },
+          {
+            "id": "try-own-shake",
+            "label": "把抖谷穗改成自己的晃法",
+            "action": "turn",
+            "outcome": "你把沉肩改成左右转肩，惹得一圈人笑。老韩也笑：「土归土，敢改说明你看懂了，明年再给你加个鼓点。」",
+            "reward": 0
+          }
+        ]
+      }
+    },
+    {
+      "status": "requires-human-review",
+      "review": {
+        "structure": "pending",
+        "source": "pending",
+        "content": "pending",
+        "rights": "pending",
+        "economy": "pending"
+      },
+      "source": {
+        "id": "huagudeng-sidestep",
+        "name": "闪身步（花鼓灯步法）",
+        "url": "https://epaper.gmw.cn/gmrb/html/content/202611/04/content_29048.html",
+        "platform": "光明日报（已核验）",
+        "publisher": "光明日报 朱怡淼（南京师范大学教授）",
+        "references": [
+          "https://m.thepaper.cn/newsdetail_forward_34477333",
+          "https://www.sina.cn/news/detail/5356750655980409.html"
+        ],
+        "discoveredAt": "2026-11-24T12:20:00.000Z",
+        "verifiedAt": "2026-11-24T12:24:55.000Z",
+        "context": "光明日报2026-11-04第13版评论，作者朱怡淼，记录闪身步出自国家级非遗安徽花鼓灯，源自北京舞蹈学院赵铁春2018年前后录制的教学视频；2026年教学视频被网友翻出后与狗熊哆嗦毛一同走红。澎湃新闻11月13日报道其在两岸引发模仿。",
+        "meaning": "腰腹发力、手脚反向配合，重心快速平移，像武侠里的轻身步；原本是花鼓灯演员的基础步法，走红后成为网友在通勤、让路等日常场景里的幽默模仿。",
+        "adaptation": "改成村口窄道错身让担：周婶教后生腰一拧、肩一错。两条分支只演出学步错身或先挪开路边竹筐，不改变道路、碰撞或经营数值。机制建议常驻，本轮上线窗口至2027-01-05。",
+        "validUntil": "2027-01-05T00:00:00.000Z",
+        "safety": "reviewed-safe",
+        "mediaRights": "no-external-media",
+        "rightsBasis": "报道版面、教学视频、综艺片段和配图的权利未取得；只采用拧腰错肩让路的通用动作概念，使用原创村民、窄道、竹筐和对白，未下载、复用或改编任何媒体，也未引用艺人姓名或节目台词。"
+      },
+      "event": {
+        "id": "huagudeng-sidestep",
+        "category": "village",
+        "trigger": "explore",
+        "title": "窄道上的闪身步",
+        "dialogue": "村口窄道上，两副担子卡在一起。唱过花鼓灯的周婶把扁担一横：「别硬挤，腰一拧，肩一错，闪身步就过去了。」后生们半信半疑。",
+        "cooldownMs": 1800000,
+        "window": {
+          "startsAt": "2026-11-24T12:24:55.000Z",
+          "endsAt": "2027-01-05T00:00:00.000Z"
+        },
+        "origin": "adapted",
+        "sourceId": "huagudeng-sidestep",
+        "choices": [
+          {
+            "id": "learn-the-sidestep",
+            "label": "学周婶拧腰错肩",
+            "action": "slide",
+            "outcome": "你跟着一拧一错，从担子边滑过去。周婶拍手：「这步不是躲人，是给人留路。会闪，也得会等。」",
+            "reward": 0
+          },
+          {
+            "id": "move-the-baskets",
+            "label": "先把路边的竹筐挪开",
+            "action": "lift",
+            "outcome": "你和后生把竹筐搬到墙根，窄道一下宽了。周婶笑：「会闪是本事，肯挪也是本事，两样都学点。」",
+            "reward": 0
+          }
+        ]
+      }
+    }
+  ]
+}

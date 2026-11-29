@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "version": 4,
+  "publishedAt": "2026-11-24T11:55:42.816Z",
+  "events": [
+    {
+      "id": "layered-subsidy-roast-potato",
+      "category": "stall",
+      "trigger": "sale",
+      "title": "层层让利的烤薯",
+      "dialogue": "卖烤薯的赵婶把木牌一翻：原价八百八十八文，村口补五百，集市补三百，摊上再让七十，到手十八文。她自己也绷不住，笑了一声。「别当真，炉子里就这个价。你听个响，我卖个热乎。」",
+      "cooldownMs": 1800000,
+      "window": {
+        "startsAt": "2026-11-23T03:19:30.000Z",
+        "endsAt": "2026-12-20T00:00:00.000Z"
+      },
+      "origin": "adapted",
+      "sourceId": "layered-subsidy-roast-potato",
+      "choices": [
+        {
+          "id": "raise-board",
+          "label": "帮她把木牌举高",
+          "action": "lift",
+          "outcome": "你把木牌举过摊棚，赵婶趁势把价目念得抑扬顿挫。围过来的人笑成一片，她塞给你一只烤薯：「吆喝归吆喝，钱还是十八文。」",
+          "reward": 0
+        },
+        {
+          "id": "ask-real-price",
+          "label": "敲敲木牌，请她写清实价",
+          "action": "tap",
+          "outcome": "赵婶把木牌翻到背面，只写「十八文一只」。「早该这么写。热闹是添头，价钱得让人看明白。」",
+          "reward": 0
+        }
+      ]
+    },
+    {
+      "id": "handmade-village-cart",
+      "category": "build",
+      "trigger": "build",
+      "title": "边角料手搓的小车",
+      "dialogue": "建造区角落，老秦把几块短木条拼成一辆小推车。有人笑他费事，他拿刨子刮了刮边：「买现成的快，可这几块料是我挑的，哪儿不顺手动哪儿。」",
+      "cooldownMs": 1800000,
+      "window": {
+        "startsAt": "2026-11-23T12:24:54.561Z",
+        "endsAt": "2027-01-05T00:00:00.000Z"
+      },
+      "origin": "adapted",
+      "sourceId": "handmade-village-cart",
+      "choices": [
+        {
+          "id": "follow-plan",
+          "label": "照旧图纸慢慢打磨",
+          "action": "slide",
+          "outcome": "你按住图纸，老秦把轮子一点点找圆。推到第三圈，车把终于不晃了。他拍拍车沿：「慢是慢，推起来稳。」",
+          "reward": 0
+        },
+        {
+          "id": "make-it-work",
+          "label": "先搭个能用的架子",
+          "action": "lift",
+          "outcome": "你们先把车架立起来，缺的横档用麻绳一绑。老秦试着推了两步，笑了：「先能用，再慢慢顺。手搓就这点好，改起来不心疼。」",
+          "reward": 0
+        }
+      ]
+    },
+    {
+      "id": "big-water-watering-can",
+      "category": "farm",
+      "trigger": "harvest",
+      "title": "大壶绕不过小田埂",
+      "dialogue": "收完菜，吴伯抱来一把空喷壶，壶嘴比扁担还长。他在田埂上转了半圈，壶嘴又指回自己。「我寻思这壶能少跑两趟。你瞧，它连一趟都不肯走。」",
+      "cooldownMs": 1800000,
+      "window": {
+        "startsAt": "2026-11-23T01:49:40.348Z",
+        "endsAt": "2026-12-06T16:00:00.000Z"
+      },
+      "origin": "adapted",
+      "sourceId": "big-water-watering-can",
+      "prop": "watering-can",
+      "choices": [
+        {
+          "id": "lift-pot",
+          "label": "抬住壶底，试摆到田边",
+          "action": "lift",
+          "outcome": "你和吴伯把空壶抬到田边的石墩上。他围着壶走了一圈，拍拍壶盖。「这下省事了。以后它管坐着，我管跑腿。」",
+          "reward": 0
+        },
+        {
+          "id": "turn-pot",
+          "label": "转开壶嘴，给水勺留个位置",
+          "action": "turn",
+          "outcome": "你把壶嘴转到田埂外侧。吴伯把小木勺挂在壶把上，自己侧身走了个来回。「田埂是窄了点。勺子懂事，它会让路。」",
+          "reward": 0
+        }
+      ]
+    },
+    {
+      "id": "soil-lineup",
+      "category": "farm",
+      "trigger": "harvest",
+      "title": "蒜薹排队量个头",
+      "dialogue": "吴伯把两捆菜往田埂上一摆：「这捆叶子伸得直，那捆躲在后头。快来评评，谁的腰杆最硬？」",
+      "cooldownMs": 1800000,
+      "window": null,
+      "origin": "project-original",
+      "sourceId": null,
+      "choices": [
+        {
+          "id": "lift",
+          "label": "提起来比一比",
+          "action": "lift",
+          "outcome": "你提起两捆菜，短的那捆立刻露出两寸长的根。吴伯乐了，付了两枚评菜工钱。",
+          "reward": 2
+        },
+        {
+          "id": "turn",
+          "label": "掉个头看菜根",
+          "action": "turn",
+          "outcome": "吴伯把菜翻过来，泥巴一抖，露出一对分不开的根。「行，两位并列。」",
+          "reward": 0
+        }
+      ]
+    },
+    {
+      "id": "basket-stamp",
+      "category": "stall",
+      "trigger": "sale",
+      "title": "空篮也要盖章",
+      "dialogue": "买家付完钱，把空篮也放上柜台：「家里有六只篮子，会自己上街的就这一只。劳驾给它留个记号。」",
+      "cooldownMs": 1800000,
+      "window": null,
+      "origin": "project-original",
+      "sourceId": null,
+      "choices": [
+        {
+          "id": "tap",
+          "label": "盖个回头客章",
+          "action": "tap",
+          "outcome": "买家端详篮底那枚印，留下一枚灵石：「回去让另五只也看看。」",
+          "reward": 1
+        },
+        {
+          "id": "slide",
+          "label": "把篮子推回去",
+          "action": "slide",
+          "outcome": "你把篮子推回去。买家把手往提梁一套：「行，今儿我就押着它回家。」",
+          "reward": 0
+        }
+      ]
+    },
+    {
+      "id": "well-road-sign",
+      "category": "village",
+      "trigger": "explore",
+      "title": "路牌给自己指路",
+      "dialogue": "村道岔口的木牌转了一圈，三支箭头全指回木牌。吴伯挠挠头：「再这么指，天黑前它该跟自己会师了。」",
+      "cooldownMs": 1800000,
+      "window": null,
+      "origin": "project-original",
+      "sourceId": null,
+      "choices": [
+        {
+          "id": "turn",
+          "label": "把箭头对准田埂",
+          "action": "turn",
+          "outcome": "你转正箭头，提菜篓的村民顺利找到田边近路。吴伯递来一枚修牌工钱。",
+          "reward": 1
+        },
+        {
+          "id": "tap",
+          "label": "敲紧松动的木钉",
+          "action": "tap",
+          "outcome": "木钉咔哒一声卡紧。吴伯照着你敲的地方划了道记号，下次巡路先检查这里。",
+          "reward": 0
+        }
+      ]
+    },
+    {
+      "id": "foreman-plumb-line",
+      "category": "build",
+      "trigger": "build",
+      "title": "午休的线坠",
+      "dialogue": "工头刚收工具，线坠忽然横了过来。「它从前只管直不直，今儿还管起午休了？」",
+      "cooldownMs": 1800000,
+      "window": null,
+      "origin": "project-original",
+      "sourceId": null,
+      "choices": [
+        {
+          "id": "sway",
+          "label": "松开缠住的线绳",
+          "action": "sway",
+          "outcome": "线坠荡了两下，垂直落定。工头把工钱分了你两枚，顺手把线绕进木盒。",
+          "reward": 2
+        },
+        {
+          "id": "lift",
+          "label": "举高看看挂钩",
+          "action": "lift",
+          "outcome": "你举起线坠，工头从挂钩边抽出一根草梗。原来它搭的还真是一张吊床。",
+          "reward": 0
+        }
+      ]
+    },
+    {
+      "id": "ranch-feeding-bell",
+      "category": "spirit",
+      "trigger": "ranch-visit",
+      "title": "饭铃抢跑",
+      "dialogue": "才到围栏边，饭铃就响了。几只灵兽早已排齐，最矮的那只踩着石头，嘴边还挂着铃绳。",
+      "cooldownMs": 1800000,
+      "window": null,
+      "origin": "project-original",
+      "sourceId": null,
+      "choices": [
+        {
+          "id": "hop",
+          "label": "轻拍食槽请它下来",
+          "action": "hop",
+          "outcome": "小灵兽跳回队尾，牧场管事趁机把铃挂高，谢了你一枚灵石。",
+          "reward": 1
+        },
+        {
+          "id": "sway",
+          "label": "把铃绳往旁边拨",
+          "action": "sway",
+          "outcome": "铃绳轻摆，小灵兽跟着偏了偏头，终于松了口，乖乖在队尾坐下。",
+          "reward": 0
+        }
+      ]
+    },
+    {
+      "id": "paper-windmill-day",
+      "category": "limited",
+      "trigger": "limited-visit",
+      "title": "商城借风日",
+      "dialogue": "掌柜在柜台边夹了排纸风车：「借一阵风试货。转得最勤那只，下回摆在门口招客。」",
+      "cooldownMs": 86400000,
+      "window": {
+        "startsAt": "2026-11-22T00:00:00.000Z",
+        "endsAt": "2026-12-22T00:00:00.000Z"
+      },
+      "origin": "project-original",
+      "sourceId": null,
+      "choices": [
+        {
+          "id": "turn",
+          "label": "转动红纸风车",
+          "action": "turn",
+          "outcome": "红纸风车先转了起来，带得隔壁两只也动了。掌柜付了两枚试货工钱。",
+          "reward": 2
+        },
+        {
+          "id": "slide",
+          "label": "把风车移到通风处",
+          "action": "slide",
+          "outcome": "你把木架推近门口，六只一起转起来。掌柜索性把整排都留在外头。",
+          "reward": 0
+        }
+      ]
+    }
+  ]
+}

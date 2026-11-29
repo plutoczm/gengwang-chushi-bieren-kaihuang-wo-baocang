@@ -1,0 +1,55 @@
+{
+  "source": {
+    "id": "big-water-watering-can",
+    "prop": "watering-can",
+    "name": "喝大水（大水理论）",
+    "url": "https://hb.dzwww.com/p/paV5iLTKPG4.html",
+    "platform": "抖音（传播起点）；海报新闻转载界面新闻（已核验）",
+    "publisher": "长安二球（两篇公开报道具名归因，首发帖未直验）",
+    "references": [
+      "https://k.sina.cn/article_5953189932_162d6782c067052f5y.html?from=health"
+    ],
+    "discoveredAt": "2026-11-23T01:49:00.000Z",
+    "verifiedAt": "2026-11-23T01:49:40.348Z",
+    "context": "界面新闻经海报新闻转载的10月28日报道将起点追溯到2026年9月底长安二球的抖音短视频，10月初二创上抖音热榜并扩散至微博。10月29日新浪刊载的顶尖广告报道也归因于该账号。两篇均可读，均未见首发视频直链。",
+    "meaning": "网友戏称用大瓶白水替代甜饮，晒大瓶打卡，把省事省钱的选择说得煞有介事。笑点是把普通日用品郑重其事地当成身份标志。",
+    "adaptation": "建议限时至北京时间12月7日零点。只借用大号日用品被吹捧的反差，换成田埂上不便转弯的大喷壶。两条分支只演出试摆空壶或转向安排水勺，不发生实际浇水或结算。",
+    "validUntil": "2026-12-06T16:00:00.000Z",
+    "safety": "reviewed-safe",
+    "mediaRights": "no-external-media",
+    "rightsBasis": "来源涉及第三方短视频、截图和报道配图，权利未核明。草稿只采用通用反差，使用原创村民对白、空壶和水勺动作；没有下载、复用或改编第三方媒体，也没有照抄口号。"
+  },
+  "generation": "qoder",
+  "createdAt": "2026-11-23T02:04:30.312Z",
+  "event": {
+    "id": "big-water-watering-can",
+    "category": "farm",
+    "trigger": "harvest",
+    "title": "大壶绕不过小田埂",
+    "dialogue": "收完菜，吴伯抱来一把空喷壶，壶嘴比扁担还长。他在田埂上转了半圈，壶嘴又指回自己。「我寻思这壶能少跑两趟。你瞧，它连一趟都不肯走。」",
+    "cooldownMs": 1800000,
+    "window": {
+      "startsAt": "2026-11-23T01:49:40.348Z",
+      "endsAt": "2026-12-06T16:00:00.000Z"
+    },
+    "origin": "adapted",
+    "sourceId": "big-water-watering-can",
+    "prop": "watering-can",
+    "choices": [
+      {
+        "id": "lift-pot",
+        "label": "抬住壶底，试摆到田边",
+        "action": "lift",
+        "outcome": "你和吴伯把空壶抬到田边的石墩上。他围着壶走了一圈，拍拍壶盖。「这下省事了。以后它管坐着，我管跑腿。」",
+        "reward": 0
+      },
+      {
+        "id": "turn-pot",
+        "label": "转开壶嘴，给水勺留个位置",
+        "action": "turn",
+        "outcome": "你把壶嘴转到田埂外侧。吴伯把小木勺挂在壶把上，自己侧身走了个来回。「田埂是窄了点。勺子懂事，它会让路。」",
+        "reward": 0
+      }
+    ]
+  }
+}

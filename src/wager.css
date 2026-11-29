@@ -1,0 +1,253 @@
+#panel[data-panel-name='gamble'] .wager-head {
+  display: grid;
+  align-items: start;
+  margin-bottom: 10px;
+}
+
+#panel[data-panel-name='gamble'] .wager-wallet {
+  z-index: 1;
+  grid-area: 1 / 1;
+  justify-self: start;
+  max-width: calc(100% - 130px);
+  margin: 0;
+  padding-block: 8px;
+  color: var(--panel-ink);
+  overflow-wrap: anywhere;
+}
+
+.wager-wallet strong { font-variant-numeric: tabular-nums; }
+.wager-help { grid-area: 1 / 1; }
+
+.wager-help summary {
+  width: max-content;
+  min-height: 44px;
+  margin-inline-start: auto;
+  padding: 8px 12px;
+  border: 2px solid #451b68;
+  border-radius: 11px;
+  background: var(--violet);
+  color: #311649;
+  box-shadow: var(--button-depth);
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.wager-help summary:hover { background: #e3baff; }
+.wager-help summary:focus-visible { outline: 3px solid #284a96; outline-offset: 2px; }
+
+#panel .wager-help ul {
+  margin-top: 8px;
+  padding: 10px 16px 10px 32px;
+  line-height: 1.5;
+  border: 2px solid #9167b4;
+  border-radius: 10px;
+  background: #f3e0ff;
+  color: #39254f;
+}
+
+.wager-help li + li { margin-top: 6px; }
+
+.wager-table {
+  --wager-text: #f6ffdf;
+  --wager-focus: #fff776;
+  padding: 5px clamp(10px, 3vw, 25px) 16px;
+  overflow: hidden;
+  border: 5px solid #291e40;
+  border-radius: 17px;
+  background: radial-gradient(ellipse at 50% 0%, #38834b, #18472d 78%);
+  color: var(--wager-text);
+  text-align: center;
+  box-shadow: inset 0 0 0 2px #9f71cf, 0 3px 3px #261b404a;
+}
+.wager-table[data-outcome='win'] { box-shadow: inset 0 0 0 2px var(--sun), 0 3px 3px #261b404a; }
+.wager-table[data-outcome='loss'] { box-shadow: inset 0 0 0 2px #f39aaf, 0 3px 3px #261b404a; }
+
+.wager-scene {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 110px;
+  padding-inline: 3px;
+  background: radial-gradient(ellipse at 53% 75%, #132f2860, transparent 65%);
+}
+
+.wager-scene .wager-dealer { width: 124px; margin-right: -10px; }
+
+.wager-tray {
+  position: relative;
+  align-self: stretch;
+  width: 112px;
+}
+
+#panel .wager-tray .wager-cup {
+  position: absolute;
+  z-index: 1;
+  left: 4px;
+  bottom: 7px;
+  width: 89px;
+  margin: 0;
+  transform-origin: center 75%;
+}
+
+#panel .wager-tray .wager-dice {
+  position: absolute;
+  left: 15px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  margin: 0;
+}
+
+.wager-die {
+  display: grid;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  width: 33px;
+  height: 33px;
+  padding: 4px;
+  border: 2px solid #36244a;
+  border-radius: 8px;
+  background: linear-gradient(140deg, #fffdee, #f6de9b);
+  box-shadow: inset 0 -2px #c18345, 0 3px 3px #152e27a6;
+  transform: rotate(-8deg);
+}
+
+.wager-die + .wager-die { transform: rotate(9deg); }
+
+.wager-pip {
+  width: 5px;
+  height: 5px;
+  place-self: center;
+  border-radius: 50%;
+  background: #5e3a29;
+}
+
+.wager-die[data-face='1'] .wager-pip { background: #9b3e32; }
+
+#panel .wager-tray:has(.wager-dice) .wager-cup {
+  transform: translate(64px, -17px) rotate(26deg);
+}
+
+#panel .wager-table[data-phase='shaking'] .wager-cup { animation: wager-cup-shake 680ms ease-in-out; }
+#panel .wager-table[data-phase='revealing'] .wager-cup { animation: wager-cup-open 370ms ease-out; }
+#panel .wager-table[data-phase='revealing'] .wager-dice { animation: wager-show-dice 390ms ease-out; }
+
+@keyframes wager-cup-shake {
+  18%, 50% { transform: translate(-6px, -12px) rotate(-15deg); }
+  33%, 67% { transform: translate(8px, -16px) rotate(16deg); }
+  83% { transform: translate(-2px, -6px) rotate(-7deg); }
+}
+
+@keyframes wager-cup-open {
+  from { transform: none; }
+  55% { transform: translate(36px, -34px) rotate(20deg); }
+}
+
+@keyframes wager-show-dice {
+  from, 28% { opacity: 0; transform: translateX(4px) scale(.94); }
+}
+
+#panel .wager-dialogue {
+  margin: 0 auto 9px;
+  padding: 6px 10px;
+  width: fit-content;
+  max-width: 100%;
+  border: 2px solid #102d21;
+  border-radius: 10px;
+  background: #16442e;
+  line-height: 1.45;
+}
+
+.wager-dialogue strong { color: var(--sun); }
+
+#panel .wager-progress { margin: 0 0 8px; color: var(--sun); font-weight: 750; }
+#panel .wager-closed { margin: 4px 0 10px; color: var(--wager-text); font-size: .84rem; }
+
+#panel .wager-table .wager-result {
+  width: fit-content;
+  margin: 0 auto 12px;
+  padding: 6px 12px;
+  border: 2px solid #20391d;
+  border-radius: 10px;
+  background: var(--sun);
+  color: #392b16;
+  font-size: .94rem;
+  font-weight: 750;
+  line-height: 1.45;
+}
+#panel .wager-table[data-outcome='loss'] .wager-result { border-color: #532740; background: #ffc8dc; color: #58213f; }
+
+#panel .wager-result p { margin: 0; }
+#panel .wager-result strong { margin-left: 6px; white-space: nowrap; }
+#panel .wager-result .wager-points { margin-bottom: 3px; }
+
+.wager-guesses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+#panel .wager-table [data-wager-guess] { --face: var(--sun); min-width: 104px; }
+#panel .wager-table [data-wager-guess='odd'] { --face: var(--cyan); }
+#panel .wager-table [data-wager-cancel] { --face: var(--violet); }
+
+#panel[data-panel-name='gamble'] .wager-table :is(button, [tabindex]):focus-visible {
+  outline: 3px solid var(--wager-focus);
+  outline-offset: 2px;
+}
+
+.stake-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  justify-items: center;
+  gap: 7px 5px;
+}
+
+#panel[data-panel-name='gamble'] .stake-chip {
+  --chip-fill: var(--sun);
+  --chip-edge: #bd711e;
+  display: grid;
+  place-items: center;
+  width: min(100%, 73px);
+  aspect-ratio: 1;
+  min-height: 44px;
+  padding: 2px;
+  border: 2px solid #142e25;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--chip-fill) 52%, transparent 53%),
+    repeating-conic-gradient(var(--chip-edge) 0 18deg, var(--chip-fill) 18deg 45deg);
+  color: #172c22;
+  box-shadow: inset 0 0 0 3px #ffffda80, inset 0 -5px #192c2940, 0 3px 4px #0b241c96;
+  font-size: .8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+#panel[data-panel-name='gamble'] .chip-1 { --chip-fill: var(--lime); --chip-edge: #5b962b; }
+#panel[data-panel-name='gamble'] .chip-2 { --chip-fill: var(--cyan); --chip-edge: #267b95; }
+#panel[data-panel-name='gamble'] .chip-3 { --chip-fill: var(--violet); --chip-edge: #77449d; }
+#panel[data-panel-name='gamble'] .stake-chip:hover:not(:disabled) { filter: brightness(1.12); }
+#panel[data-panel-name='gamble'] .stake-chip:active:not(:disabled) { box-shadow: inset 0 3px 4px #18312670; }
+#panel[data-panel-name='gamble'] .stake-chip:disabled {
+  --chip-fill: #d2dcca;
+  --chip-edge: #8f9b82;
+  border-style: dashed;
+  color: #414e3e;
+  box-shadow: none;
+  opacity: 1;
+}
+
+@media (max-width: 440px) {
+  .wager-scene .wager-dealer { width: 106px; }
+  #panel .wager-tray .wager-cup { width: 76px; }
+}
+@media (max-width: 370px) {
+  .stake-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+body:has(.reduced-motion) #panel .wager-table[data-phase] :is(.wager-cup, .wager-dice) { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  #panel .wager-table[data-phase] :is(.wager-cup, .wager-dice) { animation: none; }
+}

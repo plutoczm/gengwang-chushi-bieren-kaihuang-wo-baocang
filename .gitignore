@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.s04-meme-preview/
+.s04-preview/
+.s04-preview-final/
+*.local

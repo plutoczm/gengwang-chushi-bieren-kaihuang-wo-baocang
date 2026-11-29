@@ -1,0 +1,6 @@
+{
+  "scope": "production",
+  "reviewer": "Qoder 内容审查（用户授权发布）",
+  "notes": "用户 2026-11-24 确认接入公开奇闻包。核对云南网转载人民日报海外版来源记录，只采用“个人动手做小物件”的通用概念；老秦、小推车、刨木和试推均为原创，未使用报道版面、配图或原句。两项奖励均为零，不产生真实建造或库存变化；窗口至 2027-01-05。",
+  "checks": { "structure": true, "source": true, "content": true, "rights": true, "economy": true }
+}

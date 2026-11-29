@@ -1,0 +1,6 @@
+{
+  "scope": "production",
+  "reviewer": "Qoder 内容审查（用户授权发布）",
+  "notes": "用户 2026-11-24 确认接入公开奇闻包。核对哈尔滨日报与中华网转载记录，只借用“原价—多层补贴—到手价”的话术结构；赵婶、烤薯、木牌和全部数字均为原创，未使用原视频、摊主肖像、品牌或原口号。两项奖励均为零，不发生真实交易；窗口至 2026-12-20。",
+  "checks": { "structure": true, "source": true, "content": true, "rights": true, "economy": true }
+}
